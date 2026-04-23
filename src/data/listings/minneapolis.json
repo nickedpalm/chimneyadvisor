@@ -1,0 +1,359 @@
+[
+  {
+    "slug": "2nd-generation-chimneys-inc-minneapolis",
+    "name": "2nd Generation Chimneys, Inc.",
+    "city": "Minneapolis",
+    "state": "MN",
+    "address": "",
+    "lat": 44.9772995,
+    "lng": -93.2654692,
+    "phone": "763-772-0815",
+    "website": "https://www.2ndgenerationchimneys.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Family-owned chimney service provider offering NFPA-level chimney inspections, repairs, and relining in the Minneapolis\u2013Saint Paul area.",
+    "certifications": [],
+    "services": [
+      "NFPA-level chimney inspections",
+      "chimney repairs",
+      "chimney relining"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:47:12",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.95,
+      "keywords": [
+        "knowledgeable",
+        "professional",
+        "great job",
+        "comfortable",
+        "education",
+        "reliable"
+      ],
+      "highlights": [
+        {
+          "text": "David provided us with the information and education we needed to make the decision",
+          "sentiment": "positive"
+        },
+        {
+          "text": "We feel very comfortable that the work will be complet",
+          "sentiment": "positive"
+        },
+        {
+          "text": "We have had you come out to both of our homes and you have always done a great job",
+          "sentiment": "positive"
+        },
+        {
+          "text": "We appreciate how knowledgeable and professional you are",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "2nd Generation Chimneys consistently receives highly positive reviews praising their knowledgeable staff, professional service, and quality work across multiple customer visits."
+    }
+  },
+  {
+    "slug": "chimcare-minneapolis",
+    "name": "Chimcare",
+    "city": "Minneapolis",
+    "state": "MN",
+    "address": "",
+    "lat": 44.9772995,
+    "lng": -93.2654692,
+    "phone": "612-509-9564",
+    "website": "https://www.chimcare.com",
+    "email": "harold@chimcare.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 4.7,
+    "review_count": 0,
+    "description": "Provides comprehensive chimney inspections including Level 1 assessments, sweeps, and repairs in Minneapolis.",
+    "certifications": [],
+    "services": [
+      "Level 1 chimney inspections",
+      "chimney sweep",
+      "chimney repairs"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:47:12",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.93,
+      "keywords": [
+        "Level 1 chimney inspections",
+        "chimney sweep",
+        "chimney repairs"
+      ],
+      "highlights": [],
+      "summary": "Provides comprehensive chimney inspections including Level 1 assessments, sweeps, and repairs in Minneapolis."
+    }
+  },
+  {
+    "slug": "chimney-doctors-minneapolis",
+    "name": "Chimney Doctors",
+    "city": "Minneapolis",
+    "state": "MN",
+    "address": "",
+    "lat": 44.9772995,
+    "lng": -93.2654692,
+    "phone": "",
+    "website": "https://chimneydoctorsmn.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Family-owned full-service chimney and fireplace company operated by Minnesota's only Certified Master Chimney Sweep since 1997.",
+    "certifications": [],
+    "services": [
+      "chimney sweep",
+      "chimney repair",
+      "fireplace services"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:47:12",
+    "sentiment": null
+  },
+  {
+    "slug": "fredrickson-masonry-and-chimney-repair-minneapolis",
+    "name": "Fredrickson Masonry and Chimney Repair",
+    "city": "Minneapolis",
+    "state": "MN",
+    "address": "",
+    "lat": 44.9772995,
+    "lng": -93.2654692,
+    "phone": "0994060371",
+    "website": "https://www.fredricksonmasonry.com",
+    "email": "Dylan@FredricksonMasonry.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Offers comprehensive chimney repair services including cap repair, crown restoration, and rebuilds in West Metro, South Metro, and surrounding areas.",
+    "certifications": [],
+    "services": [
+      "chimney cap repair",
+      "crown restoration",
+      "chimney rebuilds"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:47:12",
+    "sentiment": null
+  },
+  {
+    "slug": "heartland-inspections-minneapolis",
+    "name": "Heartland Inspections",
+    "city": "Minneapolis",
+    "state": "MN",
+    "address": "",
+    "lat": 44.9772995,
+    "lng": -93.2654692,
+    "phone": "6666666667",
+    "website": "https://heartlandinspections.com",
+    "email": "office@heartlandinspections.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Provides Level II chimney camera inspections according to CSIA standards in Minneapolis and St. Paul areas.",
+    "certifications": [],
+    "services": [
+      "Level II chimney camera inspections",
+      "chimney and fireplace inspections"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:47:12",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.85,
+      "keywords": [
+        "best",
+        "home inspectors",
+        "Minneapolis",
+        "Twin Cities",
+        "professional"
+      ],
+      "highlights": [
+        {
+          "text": "The Best Home Inspectors in Minneapolis&Twin Cities!",
+          "sentiment": "positive"
+        },
+        {
+          "text": "See What Our Clients SAY!",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Heartland Inspections has a strong positive reputation, positioning itself as a top-rated home inspection service in the Minneapolis and Twin Cities area with emphasis on client testimonials."
+    }
+  },
+  {
+    "slug": "jack-pixley-sweeps-minneapolis",
+    "name": "Jack Pixley Sweeps",
+    "city": "Minneapolis",
+    "state": "MN",
+    "address": "",
+    "lat": 44.9772995,
+    "lng": -93.2654692,
+    "phone": "763-422-0481",
+    "website": "https://jackpixleysweeps.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Provides chimney sweeps, inspections, fireplace, and masonry services since 1977 in Minneapolis and St. Paul area.",
+    "certifications": [],
+    "services": [
+      "chimney sweep",
+      "chimney inspection",
+      "masonry services"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:47:12",
+    "sentiment": null
+  },
+  {
+    "slug": "minnesota-chimneys-minneapolis",
+    "name": "Minnesota Chimneys",
+    "city": "Minneapolis",
+    "state": "MN",
+    "address": "150 W 88th St unit 128, Minneapolis, MN 55420",
+    "lat": 44.9772995,
+    "lng": -93.2654692,
+    "phone": "",
+    "website": "https://chimneysweepminnesota.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 4.9,
+    "review_count": 24,
+    "description": "Specializes in chimney sweeping, maintenance, cleaning, inspection, and fireplace services with high customer satisfaction.",
+    "certifications": [],
+    "services": [
+      "chimney sweeping",
+      "chimney inspection",
+      "fireplace services"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:47:12",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.98,
+      "keywords": [
+        "chimney sweeping",
+        "chimney inspection",
+        "fireplace services"
+      ],
+      "highlights": [
+        {
+          "text": "nearly perfect customer satisfaction ratings",
+          "sentiment": "positive"
+        },
+        {
+          "text": "attention to detail and customer service excellence",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Specializes in chimney sweeping, maintenance, cleaning, inspection, and fireplace services with high customer satisfaction."
+    }
+  },
+  {
+    "slug": "the-chimney-pros-minneapolis",
+    "name": "The Chimney Pro's",
+    "city": "Minneapolis",
+    "state": "MN",
+    "address": "",
+    "lat": 44.9772995,
+    "lng": -93.2654692,
+    "phone": "4563544527",
+    "website": "https://chimneyprosmn.com",
+    "email": "info@chimneyprosmn.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "CSIA Certified chimney sweep and cleaning contractor providing cleaning, repairs, and installation services in Minneapolis\u2013St. Paul.",
+    "certifications": [],
+    "services": [
+      "chimney cleaning",
+      "chimney repairs",
+      "installation services"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:47:12",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.98,
+      "keywords": [
+        "honesty",
+        "professional",
+        "knowledgeable",
+        "fair pricing",
+        "excellent quality",
+        "integrity"
+      ],
+      "highlights": [
+        {
+          "text": "Your company was the only one who focused on the actual problem, explained the situation in layperson terms",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Their honesty was refreshing! They even made a special trip to pick up a unique sized spark arrester",
+          "sentiment": "positive"
+        },
+        {
+          "text": "After I was told by 4 other chimney companies that my chimney could not be fixed, The Chimney Pro's fixed it",
+          "sentiment": "positive"
+        },
+        {
+          "text": "They do what they say they are going to do without all the BS",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "The Chimney Pro's has an exceptional reputation built on honesty, expertise, professional service, fair pricing, and consistently delivering on promises, with customers strongly recommending them over competitors."
+    }
+  }
+]

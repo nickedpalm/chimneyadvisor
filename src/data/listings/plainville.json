@@ -1,0 +1,33 @@
+[
+  {
+    "slug": "the-original-chimney-sweep-inc-plainville",
+    "name": "The Original Chimney Sweep Inc.",
+    "city": "plainville",
+    "state": "MA",
+    "address": "",
+    "lat": 42.0040375,
+    "lng": -71.3357653,
+    "phone": "",
+    "website": "https://www.originalchimneysweepma.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Specializes in chimney inspections, sweeping, and dryer vent services with 1-year labor warranty. Serves Massachusetts and Rhode Island from Plainville, MA.",
+    "certifications": [],
+    "services": [
+      "chimney inspections",
+      "chimney sweeping",
+      "dryer vent cleaning"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:44:52",
+    "sentiment": null
+  }
+]

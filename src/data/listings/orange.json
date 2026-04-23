@@ -1,0 +1,31 @@
+[
+  {
+    "slug": "trident-inspection-group-orange",
+    "name": "Trident Inspection Group",
+    "city": "orange",
+    "state": "CA",
+    "address": "",
+    "lat": 33.750631,
+    "lng": -117.8722311,
+    "phone": "(714) 332-6689",
+    "website": "https://www.tridentinspectiongroup.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Specializes in professional chimney inspections for homes, serving Orange County and surrounding areas including Los Angeles, Anaheim, Irvine, and Riverside.",
+    "certifications": [],
+    "services": [
+      "chimney inspections"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:43:37",
+    "sentiment": null
+  }
+]

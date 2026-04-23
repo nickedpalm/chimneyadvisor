@@ -1,0 +1,33 @@
+[
+  {
+    "slug": "johnson-chimney-sweep-chandlerscottsdale",
+    "name": "Johnson Chimney Sweep",
+    "city": "chandlerscottsdale",
+    "state": "AZ",
+    "address": "Not provided",
+    "lat": 0,
+    "lng": 0,
+    "phone": "(480) 568-2621",
+    "website": "https://www.johnson-chimneysweep.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Licensed and insured chimney sweep and repair professionals serving Chandler and surrounding areas with latest equipment.",
+    "certifications": [],
+    "services": [
+      "chimney sweep",
+      "chimney repair",
+      "fireplace services"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:46:21",
+    "sentiment": null
+  }
+]

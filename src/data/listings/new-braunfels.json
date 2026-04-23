@@ -1,0 +1,31 @@
+[
+  {
+    "slug": "wolfman-chimney-fireplace-new-braunfels",
+    "name": "Wolfman Chimney & Fireplace",
+    "city": "new-braunfels",
+    "state": "TX",
+    "address": "3702 I.H. 35 South Suite 101, New Braunfels, TX 78132",
+    "lat": 29.7028266,
+    "lng": -98.1257348,
+    "phone": "(830) 620-9130",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "CSIA-certified provider of chimney inspections and fireplace services.",
+    "certifications": [],
+    "services": [
+      "chimney inspections"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:44:03",
+    "sentiment": null
+  }
+]

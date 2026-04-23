@@ -1,0 +1,59 @@
+[
+  {
+    "slug": "a-1-safety-chimney-service-inc-carol-stream",
+    "name": "A-1 Safety Chimney Service, Inc.",
+    "city": "carol-stream",
+    "state": "IL",
+    "address": "",
+    "lat": 41.9125286,
+    "lng": -88.1347927,
+    "phone": "(630)827-0600",
+    "website": "https://a1safetychimney.com",
+    "email": "a1safetychimney@gmail.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Full-service chimney company offering sweeps, repairs, installations, inspections, and gas logs for Chicagoland and suburbs.",
+    "certifications": [],
+    "services": [],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:44:15",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.98,
+      "keywords": [
+        "professional",
+        "knowledgeable",
+        "on-time",
+        "friendly service",
+        "excellent work",
+        "reasonable pricing"
+      ],
+      "highlights": [
+        {
+          "text": "The best part was the service was no charge!",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Anthony is extremely knowledgeable and helpful. He answered all our questions and explained everything.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "I couldn't be happier with their professionalism and friendly service.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Great company to do business with!",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "A-1 Safety Chimney Service has an exceptional reputation with consistently praised professionalism, expertise, punctuality, and customer service across all reviews."
+    }
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "slug": "chimney-fix-lakeland",
+    "name": "Chimney Fix",
+    "city": "lakeland",
+    "state": "FL",
+    "address": "",
+    "lat": 28.0394654,
+    "lng": -81.9498042,
+    "phone": "1776789578",
+    "website": "https://chimneyfix.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "Chimney sweep and inspection services handling issues like smoke blockages and water leaks in Lakeland, FL.",
+    "certifications": [],
+    "services": [
+      "chimney sweep",
+      "inspections"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:44:09",
+    "sentiment": null
+  }
+]

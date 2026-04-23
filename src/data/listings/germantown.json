@@ -1,0 +1,33 @@
+[
+  {
+    "slug": "highs-chimney-germantown",
+    "name": "High's Chimney",
+    "city": "germantown",
+    "state": "MD",
+    "address": "",
+    "lat": 39.1712341,
+    "lng": -77.2655648,
+    "phone": "1776913613",
+    "website": "https://www.highschimney.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Chimney cleaning, inspection, and repair services in Germantown and Montgomery County, MD.",
+    "certifications": [],
+    "services": [
+      "cleaning",
+      "inspections",
+      "repairs"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:45:23",
+    "sentiment": null
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "slug": "chimcare-cambridge",
+    "name": "Chimcare",
+    "city": "cambridge",
+    "state": "MA",
+    "address": "",
+    "lat": 42.3656347,
+    "lng": -71.1040018,
+    "phone": "617-934-3603",
+    "website": "https://www.chimcare.com",
+    "email": "harold@chimcare.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 4.7,
+    "review_count": 0,
+    "description": "Full-service chimney and fireplace solutions including sweeps, repairs, gas fireplace installation, masonry repair, and dryer vent cleaning in Cambridge, MA.",
+    "certifications": [],
+    "services": [
+      "chimney inspections",
+      "chimney sweeps",
+      "masonry repairs",
+      "dryer vent cleaning"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:44:52",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.93,
+      "keywords": [
+        "chimney inspections",
+        "chimney sweeps",
+        "masonry repairs",
+        "dryer vent cleaning"
+      ],
+      "highlights": [
+        {
+          "text": "Dust free cleaning",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Full-service chimney and fireplace solutions including sweeps, repairs, gas fireplace installation, masonry repair, and dryer vent cleaning in Cambridge, MA."
+    }
+  }
+]

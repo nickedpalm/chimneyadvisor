@@ -1,0 +1,272 @@
+[
+  {
+    "slug": "aa-chimney-service-louisville",
+    "name": "AA Chimney Service",
+    "city": "Louisville",
+    "state": "KY",
+    "address": "Not provided",
+    "lat": 38.2542376,
+    "lng": -85.759407,
+    "phone": "Not provided",
+    "website": "https://aachimneyservice.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Certified chimney sweeps in the greater Louisville area providing chimney cleaning, furnace service, and fireplace installation.",
+    "certifications": [],
+    "services": [
+      "chimney cleaning",
+      "furnace service",
+      "fireplace installation",
+      "chimney repair"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:48:45",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.75,
+      "keywords": [
+        "chimney cleaning",
+        "furnace service",
+        "fireplace installation",
+        "chimney repair"
+      ],
+      "highlights": [
+        {
+          "text": "Certified chimney sweeps",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Greater Louisville area service",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Certified chimney sweeps in the greater Louisville area providing chimney cleaning, furnace service, and fireplace installation."
+    }
+  },
+  {
+    "slug": "ace-chimney-sweep-louisville",
+    "name": "ACE Chimney Sweep",
+    "city": "Louisville",
+    "state": "KY",
+    "address": "Not provided",
+    "lat": 38.2542376,
+    "lng": -85.759407,
+    "phone": "Not provided",
+    "website": "https://www.louisvillechimneysweep.com",
+    "email": "2062d0a4929b45348643784b5cb39c36@sentry.wixpress.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Locally based and family-owned chimney company serving Kentucky since the 1970s with over 40 years of experience.",
+    "certifications": [],
+    "services": [
+      "chimney sweep",
+      "chimney inspection and cleaning",
+      "chimney and masonry repair",
+      "fireplace inserts and stove installation",
+      "chimney relining",
+      "chimney caps and chase covers",
+      "dryer vent cleaning"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:48:45",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.75,
+      "keywords": [
+        "chimney sweep",
+        "chimney inspection and cleaning",
+        "chimney and masonry repair",
+        "fireplace inserts and stove installation",
+        "chimney relining"
+      ],
+      "highlights": [
+        {
+          "text": "40+ years of experience",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Family-owned",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Serving Kentucky since 1970s",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Locally based and family-owned chimney company serving Kentucky since the 1970s with over 40 years of experience."
+    }
+  },
+  {
+    "slug": "barnhill-chimney-louisville",
+    "name": "Barnhill Chimney",
+    "city": "Louisville",
+    "state": "KY",
+    "address": "Not provided",
+    "lat": 38.2542376,
+    "lng": -85.759407,
+    "phone": "Not provided",
+    "website": "https://barnhillchimney.com",
+    "email": "info@barnhillchimney.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 1500,
+    "description": "Expert chimney sweeps, inspections, and repairs. Serves 15+ cities across Central Kentucky including Lexington, Frankfort, Richmond, and Danville.",
+    "certifications": [],
+    "services": [
+      "chimney sweeping",
+      "inspections",
+      "repairs",
+      "hearth appliance installation",
+      "masonry repair"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:48:45",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.75,
+      "keywords": [
+        "chimney sweeping",
+        "inspections",
+        "repairs",
+        "hearth appliance installation",
+        "masonry repair"
+      ],
+      "highlights": [
+        {
+          "text": "Five-star reviews",
+          "sentiment": "positive"
+        },
+        {
+          "text": "25+ years in business",
+          "sentiment": "positive"
+        },
+        {
+          "text": "10+ certified technicians",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Expert chimney sweeps, inspections, and repairs. Serves 15+ cities across Central Kentucky including Lexington, Frankfort, Richmond, and Danville."
+    }
+  },
+  {
+    "slug": "louisville-chimney-sweep-repair-llc-louisville",
+    "name": "Louisville Chimney Sweep & Repair, LLC",
+    "city": "Louisville",
+    "state": "KY",
+    "address": "Not provided",
+    "lat": 38.2542376,
+    "lng": -85.759407,
+    "phone": "Not provided",
+    "website": "https://kychimneysweep.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Offers chimney inspection services with licensed, IMI-certified, and fully insured technicians.",
+    "certifications": [],
+    "services": [
+      "chimney inspection",
+      "chimney repair"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:48:45",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.75,
+      "keywords": [
+        "chimney inspection",
+        "chimney repair"
+      ],
+      "highlights": [
+        {
+          "text": "Licensed technicians",
+          "sentiment": "positive"
+        },
+        {
+          "text": "IMI-certified",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Fully insured",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Offers chimney inspection services with licensed, IMI-certified, and fully insured technicians."
+    }
+  },
+  {
+    "slug": "the-chimney-doctor-louisville",
+    "name": "The Chimney Doctor",
+    "city": "Louisville",
+    "state": "KY",
+    "address": "Not provided",
+    "lat": 38.2542376,
+    "lng": -85.759407,
+    "phone": "(502) 276-1065",
+    "website": "https://www.thechimneydoctorlouisville.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Over 30 years of experience providing chimney and masonry services to Louisville, Southern Indiana, and surrounding areas.",
+    "certifications": [],
+    "services": [
+      "chimney services",
+      "masonry services"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:48:45",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.75,
+      "keywords": [
+        "chimney services",
+        "masonry services"
+      ],
+      "highlights": [
+        {
+          "text": "30+ years of experience",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Serves Louisville and Southern Indiana",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Over 30 years of experience providing chimney and masonry services to Louisville, Southern Indiana, and surrounding areas."
+    }
+  }
+]

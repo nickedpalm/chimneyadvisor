@@ -1,0 +1,121 @@
+[
+  {
+    "slug": "owens-chimney-systems-charlotte",
+    "name": "Owens Chimney Systems",
+    "city": "Charlotte",
+    "state": "NC",
+    "address": "",
+    "lat": 35.2272086,
+    "lng": -80.8430827,
+    "phone": "(704) 554-9595",
+    "website": "https://www.owenschimneysystems.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "Annual chimney inspections to prevent fires and CO poisoning, examining firebox, flue liner, and damper in Charlotte.",
+    "certifications": [],
+    "services": [
+      "chimney inspections"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:45:01",
+    "sentiment": null
+  },
+  {
+    "slug": "smoke-alert-home-fire-safety-charlotte",
+    "name": "Smoke Alert Home Fire Safety",
+    "city": "Charlotte",
+    "state": "NC",
+    "address": "4100 Carmel Rd. Suite B 108, Charlotte, NC 28226",
+    "lat": 35.2272086,
+    "lng": -80.8430827,
+    "phone": "(704) 659-6000",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "CSIA-certified chimney inspection and fire safety services.",
+    "certifications": [],
+    "services": [
+      "chimney inspections",
+      "fire safety"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:45:01",
+    "sentiment": null
+  },
+  {
+    "slug": "the-chimney-sweep-charlotte",
+    "name": "The Chimney Sweep",
+    "city": "Charlotte",
+    "state": "NC",
+    "address": "",
+    "lat": 35.2272086,
+    "lng": -80.8430827,
+    "phone": "4066143815",
+    "website": "https://thechimneysweepnc.com",
+    "email": "ReneeandLeeknight@thechimneysweepnc.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "Comprehensive chimney services including sweeping and Level 1/2 inspections for fireplaces, wood stoves, and furnaces.",
+    "certifications": [],
+    "services": [
+      "chimney inspections",
+      "chimney sweeping"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:45:01",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.98,
+      "keywords": [
+        "professional",
+        "courteous",
+        "thorough",
+        "knowledgeable",
+        "quick response",
+        "fair pricing"
+      ],
+      "highlights": [
+        {
+          "text": "They fixed my drafting issues and cap and water problems at half the cost of the 2 other companies",
+          "sentiment": "positive"
+        },
+        {
+          "text": "I would never climb across a 5-foot chimney cap 50 feet up with nothing to catch me at all",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Tech found several issues with our chimney that could have led to very expensive repairs down the road",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Quick response to service request; thorough cleaning, detailed explanation of services and condition",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "The Chimney Sweep has an overwhelmingly positive reputation with consistent praise for professional service, courteous technicians, competitive pricing, and thorough work that exceeds customer expectations."
+    }
+  }
+]

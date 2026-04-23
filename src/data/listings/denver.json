@@ -1,0 +1,218 @@
+[
+  {
+    "slug": "a-chimney-sweep-llc-denver",
+    "name": "A Chimney Sweep LLC",
+    "city": "Denver",
+    "state": "CO",
+    "address": "",
+    "lat": 39.7392364,
+    "lng": -104.984862,
+    "phone": "",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 5.0,
+    "review_count": 682,
+    "description": "Chimney inspection and sweeping services in Denver area.",
+    "certifications": [],
+    "services": [
+      "chimney inspections",
+      "chimney sweeps"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:46:09",
+    "sentiment": {
+      "label": "positive",
+      "score": 1.0,
+      "keywords": [
+        "chimney inspections",
+        "chimney sweeps"
+      ],
+      "highlights": [
+        {
+          "text": "Exceptional service",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Chimney inspection and sweeping services in Denver area."
+    }
+  },
+  {
+    "slug": "american-fireplace-llc-denver",
+    "name": "American Fireplace LLC",
+    "city": "Denver",
+    "state": "CO",
+    "address": "",
+    "lat": 39.7392364,
+    "lng": -104.984862,
+    "phone": "",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 4.8,
+    "review_count": 449,
+    "description": "Provides chimney and fireplace inspection services as part of home inspections in Denver.",
+    "certifications": [],
+    "services": [
+      "chimney inspections",
+      "fireplace inspections"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:46:09",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.95,
+      "keywords": [
+        "chimney inspections",
+        "fireplace inspections"
+      ],
+      "highlights": [
+        {
+          "text": "Great service",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Provides chimney and fireplace inspection services as part of home inspections in Denver."
+    }
+  },
+  {
+    "slug": "chimney-service-of-colorado-denver",
+    "name": "Chimney Service of Colorado",
+    "city": "Denver",
+    "state": "CO",
+    "address": "",
+    "lat": 39.7392364,
+    "lng": -104.984862,
+    "phone": "(720) 515-0416",
+    "website": "https://www.chimneyserviceofcolorado.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "Affordable services and repairs for hearth appliances including dryer vents, fireplaces, wood stoves, and chimneys.",
+    "certifications": [],
+    "services": [
+      "chimney inspections",
+      "chimney repairs",
+      "dryer vent services",
+      "fireplace repairs"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:46:09",
+    "sentiment": null
+  },
+  {
+    "slug": "chimney-sweeps-of-america-denver",
+    "name": "Chimney Sweeps of America",
+    "city": "Denver",
+    "state": "CO",
+    "address": "",
+    "lat": 39.7392364,
+    "lng": -104.984862,
+    "phone": "303-973-7376",
+    "website": "https://chimneysweepsofamerica.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "Family-owned since 1982, provides chimney cleaning, inspections by CSIA-certified inspectors, repairs, and fireplace installations in Denver.",
+    "certifications": [],
+    "services": [
+      "chimney inspections",
+      "chimney cleaning",
+      "chimney repairs",
+      "fireplace installations"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:46:09",
+    "sentiment": null
+  },
+  {
+    "slug": "crownup-pros-denver",
+    "name": "CrownUp Pros",
+    "city": "Denver",
+    "state": "CO",
+    "address": "",
+    "lat": 39.7392364,
+    "lng": -104.984862,
+    "phone": "1776870500",
+    "website": "https://crownuppros.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "Provides chimney inspections, cleaning, repairs, restoration, and fireplace services in Denver, known for swift solutions and customer satisfaction.",
+    "certifications": [],
+    "services": [
+      "chimney inspections",
+      "chimney cleaning",
+      "chimney repairs",
+      "fireplace services"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:46:09",
+    "sentiment": null
+  },
+  {
+    "slug": "industrial-access-inc-denver",
+    "name": "Industrial Access, Inc.",
+    "city": "Denver",
+    "state": "CO",
+    "address": "3773 Cherry Creek Dr, Suite 575, Denver, CO 80209",
+    "lat": 39.7392364,
+    "lng": -104.984862,
+    "phone": "(303) 722-3224",
+    "website": "https://www.industrialaccess.com",
+    "email": "bulkmaterial@industrialaccess.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "Provides industrial chimney inspections, repairs, maintenance, NDT testing, painting, and coating services for facilities in Denver, Colorado Springs, Pueblo, Boulder, Lakewood, and surrounding areas.",
+    "certifications": [],
+    "services": [
+      "industrial chimney inspections",
+      "chimney repairs",
+      "NDT testing",
+      "painting and coating"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:46:09",
+    "sentiment": null
+  }
+]

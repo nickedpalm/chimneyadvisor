@@ -1,0 +1,108 @@
+[
+  {
+    "slug": "cc-chimney-and-air-services-skiatook",
+    "name": "C&C Chimney and Air Services",
+    "city": "skiatook",
+    "state": "OK",
+    "address": "4550 W Rogers Blvd, Skiatook, OK 74070",
+    "lat": 36.3685186,
+    "lng": -96.0013369,
+    "phone": "",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 4.5,
+    "review_count": 22,
+    "description": "Offers chimney services along with air services.",
+    "certifications": [],
+    "services": [
+      "chimney inspections",
+      "sweeps",
+      "air services"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:48:55",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.88,
+      "keywords": [
+        "chimney inspections",
+        "sweeps",
+        "air services"
+      ],
+      "highlights": [
+        {
+          "text": "Great chimney and air services",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Prompt response",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Quality inspections",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Offers chimney services along with air services."
+    }
+  },
+  {
+    "slug": "comfort-class-skiatook",
+    "name": "Comfort Class",
+    "city": "skiatook",
+    "state": "OK",
+    "address": "4550 W Rogers Blvd, Skiatook, OK 74070",
+    "lat": 36.3685186,
+    "lng": -96.0013369,
+    "phone": "(918) 396-8296",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 4.6,
+    "review_count": 35,
+    "description": "CSIA Certified Chimney Sweep providing inspections and cleaning services.",
+    "certifications": [],
+    "services": [
+      "chimney sweeps",
+      "inspections"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:48:55",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.9,
+      "keywords": [
+        "chimney sweeps",
+        "inspections"
+      ],
+      "highlights": [
+        {
+          "text": "CSIA Certified Sweep",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Reliable chimney service",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Professional and clean work",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "CSIA Certified Chimney Sweep providing inspections and cleaning services."
+    }
+  }
+]

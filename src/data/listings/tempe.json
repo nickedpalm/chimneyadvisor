@@ -1,0 +1,32 @@
+[
+  {
+    "slug": "lint-away-duct-cleaning-tempe",
+    "name": "Lint Away Duct Cleaning",
+    "city": "tempe",
+    "state": "AZ",
+    "address": "995 E Baseline Rd, Tempe, AZ 85283",
+    "lat": 33.3766924,
+    "lng": -111.9276881,
+    "phone": "(928) 200-1818",
+    "website": "Not provided",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "CSIA-Certified chimney inspector and duct cleaning service.",
+    "certifications": [],
+    "services": [
+      "chimney inspection",
+      "duct cleaning"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:46:21",
+    "sentiment": null
+  }
+]

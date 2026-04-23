@@ -1,0 +1,54 @@
+[
+  {
+    "slug": "sweepy-hollow-inc-marietta",
+    "name": "Sweepy Hollow Inc",
+    "city": "marietta",
+    "state": "GA",
+    "address": "",
+    "lat": 33.9528472,
+    "lng": -84.5496148,
+    "phone": "",
+    "website": "https://www.sweepyhollow.net",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Chimney and fireplace services company serving Northwest Georgia, specializing in comprehensive chimney care with over 25 years of experience.",
+    "certifications": [],
+    "services": [
+      "chimney sweeping",
+      "inspections",
+      "repairs",
+      "fireplace services"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:44:38",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.75,
+      "keywords": [
+        "chimney sweeping",
+        "inspections",
+        "repairs",
+        "fireplace services"
+      ],
+      "highlights": [
+        {
+          "text": "Certified chimney professionals",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Passionate about keeping chimneys safe and efficient",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Chimney and fireplace services company serving Northwest Georgia, specializing in comprehensive chimney care with over 25 years of experience."
+    }
+  }
+]

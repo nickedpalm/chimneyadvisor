@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "atlantic-chimney-inc-wareham",
+    "name": "Atlantic Chimney Inc.",
+    "city": "wareham",
+    "state": "MA",
+    "address": "",
+    "lat": 41.7626037,
+    "lng": -70.7217017,
+    "phone": "(781) 986-4888",
+    "website": "https://atlanticchimney.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Full-service chimney and fireplace company serving South Shore, Cape Cod, and surrounding areas for over 30 years. Offers cleaning, inspections, rebuilding, and repairs.",
+    "certifications": [],
+    "services": [
+      "chimney inspections",
+      "chimney cleaning",
+      "chimney repairs",
+      "fireplace services"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:44:52",
+    "sentiment": null
+  }
+]

@@ -1,0 +1,33 @@
+[
+  {
+    "slug": "gretna-chimney-fireplace-services-gretna",
+    "name": "Gretna Chimney & Fireplace Services",
+    "city": "gretna",
+    "state": "LA",
+    "address": "",
+    "lat": 29.9146493,
+    "lng": -90.0539604,
+    "phone": "(504) 370-4191",
+    "website": "https://www.chimneyfireplacegretna.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Fully licensed and insured company offering 24/7 chimney and fireplace repair, installation, and maintenance services with experienced professionals.",
+    "certifications": [],
+    "services": [
+      "chimney inspection",
+      "chimney repair",
+      "fireplace installation"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:47:54",
+    "sentiment": null
+  }
+]

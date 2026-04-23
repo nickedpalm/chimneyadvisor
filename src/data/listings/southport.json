@@ -1,0 +1,32 @@
+[
+  {
+    "slug": "smoke-alert-home-fire-safety-southport",
+    "name": "Smoke Alert Home Fire Safety",
+    "city": "southport",
+    "state": "NC",
+    "address": "758 North Shore Dr, Southport, NC 28461",
+    "lat": 33.921563,
+    "lng": -78.0202677,
+    "phone": "(910) 515-8912",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "CSIA-certified home fire safety and chimney inspection services.",
+    "certifications": [],
+    "services": [
+      "chimney inspections",
+      "fire safety"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:45:01",
+    "sentiment": null
+  }
+]

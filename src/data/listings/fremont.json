@@ -1,0 +1,62 @@
+[
+  {
+    "slug": "fireplace-chimney-services-fremont",
+    "name": "Fireplace & Chimney Services",
+    "city": "fremont",
+    "state": "NE",
+    "address": "",
+    "lat": 41.4338363,
+    "lng": -96.4960449,
+    "phone": "(402) 532-4746",
+    "website": "https://www.chimneyfireplacefremontne.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "Offers top-notch chimney inspection services in Fremont, Nebraska.",
+    "certifications": [],
+    "services": [
+      "chimney inspection"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:49:02",
+    "sentiment": null
+  },
+  {
+    "slug": "the-chimney-doctor-fremont",
+    "name": "The Chimney Doctor",
+    "city": "fremont",
+    "state": "NE",
+    "address": "",
+    "lat": 41.4338363,
+    "lng": -96.4960449,
+    "phone": "",
+    "website": "https://www.chimneydoctorne.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "Expert chimney cleaning, inspections, and maintenance serving Omaha, Lincoln, and Fremont for over 35 years.",
+    "certifications": [],
+    "services": [
+      "chimney cleaning",
+      "chimney inspection",
+      "chimney maintenance"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:49:02",
+    "sentiment": null
+  }
+]

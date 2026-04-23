@@ -1,0 +1,33 @@
+[
+  {
+    "slug": "indiana-chimney-sweep-greenwood",
+    "name": "Indiana Chimney Sweep",
+    "city": "greenwood",
+    "state": "IN",
+    "address": "",
+    "lat": 39.6136987,
+    "lng": -86.1095429,
+    "phone": "317-508-3287",
+    "website": "https://www.indianachimneysweep.com",
+    "email": "605a7baede844d278b89dc95ae0a9123@sentry-next.wixpress.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Family-owned business serving central and southern Indiana, certified by the Chimney Safety Institute of America, handling masonry chimneys, prefab fireplaces, inserts, wood stoves, gas logs, and dryer vents.",
+    "certifications": [],
+    "services": [
+      "chimney inspection",
+      "chimney sweep",
+      "dryer vent cleaning"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:47:23",
+    "sentiment": null
+  }
+]

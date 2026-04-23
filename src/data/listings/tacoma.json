@@ -1,0 +1,43 @@
+[
+  {
+    "slug": "chimcare-tacoma",
+    "name": "Chimcare",
+    "city": "tacoma",
+    "state": "WA",
+    "address": "Not provided",
+    "lat": 47.2455013,
+    "lng": -122.438329,
+    "phone": "206-635-4570",
+    "website": "https://www.chimcare.com",
+    "email": "harold@chimcare.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 4.7,
+    "review_count": 0,
+    "description": "Fastest growing chimney service and repair company in Washington with extensive experience",
+    "certifications": [],
+    "services": [
+      "chimney sweep",
+      "chimney inspection",
+      "chimney repair"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:47:04",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.93,
+      "keywords": [
+        "chimney sweep",
+        "chimney inspection",
+        "chimney repair"
+      ],
+      "highlights": [],
+      "summary": "Fastest growing chimney service and repair company in Washington with extensive experience"
+    }
+  }
+]

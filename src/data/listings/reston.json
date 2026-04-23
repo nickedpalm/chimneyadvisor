@@ -1,0 +1,32 @@
+[
+  {
+    "slug": "american-professional-chimney-masonry-reston",
+    "name": "American Professional Chimney & Masonry",
+    "city": "reston",
+    "state": "VA",
+    "address": "",
+    "lat": 38.953282,
+    "lng": -77.3464516,
+    "phone": "",
+    "website": "https://www.americanprofessionalchimney.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "CSIA- and NFI-certified chimney inspection services in Reston, VA, using modern tools for comprehensive inside-to-outside examinations.",
+    "certifications": [],
+    "services": [
+      "detailed chimney inspections",
+      "masonry services"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:45:09",
+    "sentiment": null
+  }
+]

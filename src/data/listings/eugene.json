@@ -1,0 +1,39 @@
+[
+  {
+    "slug": "chimcare-eugene",
+    "name": "Chimcare",
+    "city": "eugene",
+    "state": "OR",
+    "address": "",
+    "lat": 44.0505054,
+    "lng": -123.0950506,
+    "phone": "541-752-0204",
+    "website": "https://www.chimcare.com",
+    "email": "harold@chimcare.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "Experts in chimney sweep, cleaning, and repairs in Eugene, OR and surrounding areas.",
+    "certifications": [],
+    "services": [
+      "chimney sweep",
+      "chimney repair",
+      "chimney inspection"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:47:48",
+    "sentiment": {
+      "label": "mixed",
+      "score": 0.5,
+      "keywords": [],
+      "highlights": [],
+      "summary": "Unable to analyze sentiment - review content is not provided, only reviewer names and dates are visible."
+    }
+  }
+]

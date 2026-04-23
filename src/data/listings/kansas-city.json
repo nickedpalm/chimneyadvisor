@@ -1,0 +1,302 @@
+[
+  {
+    "slug": "chimney-medic-kansas-city",
+    "name": "Chimney Medic",
+    "city": "Kansas City",
+    "state": "MO",
+    "address": "Not provided",
+    "lat": 39.100105,
+    "lng": -94.5781416,
+    "phone": "Not provided",
+    "website": "https://chimneymedic.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Fire-fighter owned, family-operated business with over 25 years of experience. Provides chimney repair and maintenance services backed by multiple certifications and top-notch safety standards.",
+    "certifications": [],
+    "services": [
+      "chimney repair",
+      "chimney maintenance"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:46:01",
+    "sentiment": null
+  },
+  {
+    "slug": "english-sweep-kansas-city",
+    "name": "English Sweep",
+    "city": "Kansas City",
+    "state": "MO",
+    "address": "Not provided",
+    "lat": 39.100105,
+    "lng": -94.5781416,
+    "phone": "(636) 225-3340",
+    "website": "https://englishsweep.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Certified chimney sweeps serving St. Louis and surrounding areas. Provides sweepings, inspections, and related services.",
+    "certifications": [],
+    "services": [
+      "chimney sweep",
+      "chimney inspection"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:46:01",
+    "sentiment": null
+  },
+  {
+    "slug": "full-service-chimney-kansas-city",
+    "name": "Full Service Chimney",
+    "city": "Kansas City",
+    "state": "MO",
+    "address": "Not provided",
+    "lat": 39.100105,
+    "lng": -94.5781416,
+    "phone": "(913) 642-6171",
+    "website": "https://fullservicechimney.com",
+    "email": "accounts@fullservicechimney.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Specializes in fireplace repairs, gas or wood stove installations, and complete system conversions to wood or gas.",
+    "certifications": [],
+    "services": [
+      "fireplace repair",
+      "gas stove installation",
+      "wood stove installation",
+      "system conversion"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:46:01",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.98,
+      "keywords": [
+        "professional",
+        "thorough",
+        "courteous",
+        "on-time",
+        "excellent customer service",
+        "honest"
+      ],
+      "highlights": [
+        {
+          "text": "I could not be more pleased. They are professional, thorough and most of all they provided excellent customer service.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Good people, honest and fair. We are happy with the work they've done.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "They stayed until the problem was fixed which delayed their next project. I am very pleased with the results.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "He recommended a few additional services, but also informed me it would not be unsafe to use the chimney until we had funds.",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Full Service Chimney has an exceptionally positive reputation, with customers consistently praising their professionalism, thoroughness, courteous service, and commitment to customer satisfaction."
+    }
+  },
+  {
+    "slug": "kleins-chimney-service-inc-kansas-city",
+    "name": "Kleins Chimney Service Inc",
+    "city": "Kansas City",
+    "state": "IL",
+    "address": "",
+    "lat": 40.9449303,
+    "lng": -90.4098839,
+    "phone": "217-787-0273",
+    "website": "https://www.kleinschimney.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Certified professionals providing chimney cleaning, repairs, tuck-pointing, and full restorations for brick and stone chimneys.",
+    "certifications": [],
+    "services": [],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:44:15",
+    "sentiment": null
+  },
+  {
+    "slug": "premium-chimney-service-kansas-city",
+    "name": "Premium Chimney Service",
+    "city": "Kansas City",
+    "state": "MO",
+    "address": "Not provided",
+    "lat": 39.100105,
+    "lng": -94.5781416,
+    "phone": "(314) 728-5336",
+    "website": "https://premiumchimneyservice.com",
+    "email": "premmiumchimney@gmail.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Chimney cleaning, repair, liner installation, and inspection services. Open 24/7.",
+    "certifications": [],
+    "services": [
+      "chimney sweep",
+      "chimney repair",
+      "liner installation",
+      "chimney inspection"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:46:01",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.98,
+      "keywords": [
+        "professional",
+        "quick/efficient",
+        "knowledgeable",
+        "competitive pricing",
+        "excellent communication",
+        "high-quality workmanship"
+      ],
+      "highlights": [
+        {
+          "text": "couldn't be happier with the experience. The team was quick, professional, and delivered excellent quality workmanship.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Pricing was very competitive!! Thanks, Daniel and team, for all your extra efforts!",
+          "sentiment": "positive"
+        },
+        {
+          "text": "kept everything spotless!! We couldn't tell they had been there other than the sparkling, shiny new chimney.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "If you're breaking out tile in the chimney and installing new flue, be warned that it's a dusty mess in that room.",
+          "sentiment": "negative"
+        }
+      ],
+      "summary": "Premium Chimney Service has an exceptional reputation with overwhelmingly positive reviews praising their professionalism, quick turnaround, competitive pricing, and outstanding communication, with only minor mentions of dust during certain jobs."
+    }
+  },
+  {
+    "slug": "st-louis-chimney-co-kansas-city",
+    "name": "St. Louis Chimney Co.",
+    "city": "Kansas City",
+    "state": "MO",
+    "address": "Not provided",
+    "lat": 39.100105,
+    "lng": -94.5781416,
+    "phone": "Not provided",
+    "website": "https://stlchimney.com",
+    "email": "info@stlchimney.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Full-service chimney professionals providing standard maintenance to complete fireplace and chimney renovations. Certified chimney technicians perform professional inspections of all major chimney and fireplace components.",
+    "certifications": [],
+    "services": [
+      "chimney inspection",
+      "chimney sweep",
+      "fireplace renovation",
+      "maintenance"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:46:01",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.98,
+      "keywords": [
+        "professional",
+        "responsive",
+        "reliable",
+        "knowledgeable",
+        "trustworthy",
+        "on-time"
+      ],
+      "highlights": [
+        {
+          "text": "Mike came right out and not only cleaned our chimney he gave us a few tips on gaining a better draw",
+          "sentiment": "positive"
+        },
+        {
+          "text": "They are always on time and very professional. I would recommend Stl Chimney to anybody",
+          "sentiment": "positive"
+        },
+        {
+          "text": "They were out here within the next day...gave me the confidence to enjoy a long winter with warm fires",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "St. Louis Chimney Co. has an excellent reputation with consistently positive reviews praising their responsiveness, professionalism, expertise, and reliable service across residential and rental properties."
+    }
+  },
+  {
+    "slug": "the-chimney-sweep-experts-kansas-city",
+    "name": "The Chimney Sweep Experts",
+    "city": "Kansas City",
+    "state": "MO",
+    "address": "Not provided",
+    "lat": 39.100105,
+    "lng": -94.5781416,
+    "phone": "(314) 817-4223",
+    "website": "https://thechimneysweepexperts.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Family-owned business with over 20 years of experience. Offers chimney sweeping for gas, wood, and furnace chimneys, inspections, and dryer vent cleaning.",
+    "certifications": [],
+    "services": [
+      "chimney sweep",
+      "chimney inspection",
+      "dryer vent cleaning"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:46:01",
+    "sentiment": null
+  }
+]

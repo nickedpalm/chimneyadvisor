@@ -1,0 +1,33 @@
+[
+  {
+    "slug": "chimney-pros-ohio-medina",
+    "name": "Chimney Pros Ohio",
+    "city": "medina",
+    "state": "OH",
+    "address": "",
+    "lat": 41.1000764,
+    "lng": -81.9382517,
+    "phone": "",
+    "website": "https://www.chimneyprosohio.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Certified chimney inspections, masonry repairs, concrete building services, and specialized cleanings.",
+    "certifications": [],
+    "services": [
+      "chimney inspection",
+      "masonry repairs",
+      "cleanings"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:44:30",
+    "sentiment": null
+  }
+]

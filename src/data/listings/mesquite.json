@@ -1,0 +1,35 @@
+[
+  {
+    "slug": "mesquite-chimney-fireplace-services-mesquite",
+    "name": "Mesquite Chimney & Fireplace Services",
+    "city": "mesquite",
+    "state": "NV",
+    "address": "Not provided",
+    "lat": 36.8035642,
+    "lng": -114.067141,
+    "phone": "Not provided",
+    "website": "https://www.fireplacechimneymesquite.com/fireplace-inspection-mesquite/",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Fully licensed and insured chimney and fireplace repair and installation company offering thorough fireplace inspections",
+    "certifications": [],
+    "services": [
+      "fireplace inspection",
+      "chimney inspection",
+      "fireplace repair",
+      "chimney repair",
+      "installation"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:48:35",
+    "sentiment": null
+  }
+]

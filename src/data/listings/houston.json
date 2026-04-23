@@ -1,0 +1,152 @@
+[
+  {
+    "slug": "lords-chimney-a-division-of-lords-services-llc-houston",
+    "name": "Lords Chimney - A Division of Lords Services, LLC",
+    "city": "Houston",
+    "state": "TX",
+    "address": "14600 Almeda Rd, Houston, TX 77053",
+    "lat": 29.6066058,
+    "lng": -95.4223762,
+    "phone": "(281) 497-4000",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "CSIA-certified chimney services including inspections.",
+    "certifications": [],
+    "services": [
+      "chimney inspections"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:44:03",
+    "sentiment": null
+  },
+  {
+    "slug": "masters-services-houston",
+    "name": "Masters Services",
+    "city": "Houston",
+    "state": "TX",
+    "address": "",
+    "lat": 29.7589382,
+    "lng": -95.3676974,
+    "phone": "",
+    "website": "https://mastersservices.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Highly rated chimney sweep and inspection services in Dallas and Houston areas.",
+    "certifications": [],
+    "services": [
+      "chimney sweeps",
+      "inspections"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:44:03",
+    "sentiment": null
+  },
+  {
+    "slug": "texans-chimney-sweep-and-repair-houston",
+    "name": "Texans Chimney Sweep and Repair",
+    "city": "Houston",
+    "state": "TX",
+    "address": "",
+    "lat": 29.7589382,
+    "lng": -95.3676974,
+    "phone": "4066143815",
+    "website": "https://texanschimneys.com",
+    "email": "Texanschimney@gmail.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Specializes in chimney inspections, sweeps, cleaning, and repairs across Texas using top tools and products.",
+    "certifications": [],
+    "services": [
+      "chimney inspections",
+      "sweeps",
+      "cleaning",
+      "repairs"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:44:03",
+    "sentiment": null
+  },
+  {
+    "slug": "texas-chimney-llc-houston",
+    "name": "Texas Chimney LLC",
+    "city": "Houston",
+    "state": "TX",
+    "address": "",
+    "lat": 29.7589382,
+    "lng": -95.3676974,
+    "phone": "713-322-5196",
+    "website": "https://texas-chimney-llc.com",
+    "email": "nadav.shoham28@gmail.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Provides certified chimney inspections evaluating masonry, flue lining, damper, and cap.",
+    "certifications": [],
+    "services": [
+      "certified chimney inspections"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:44:03",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.98,
+      "keywords": [
+        "professional",
+        "excellent work",
+        "fair price",
+        "reliable",
+        "goes above and beyond",
+        "conscientious"
+      ],
+      "highlights": [
+        {
+          "text": "Very professional. Will definitely use again and recommend to my friends.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Went beyond the normal service and ensured my gas fireplace was fixed and working correctly.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Professional job, fair price, conscientious owner and crew.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "He even came out a second time on Christmas Eve! I would hire again and again.",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Texas Chimney LLC has an excellent reputation with consistently positive reviews praising their professionalism, quality work, fair pricing, and exceptional customer service commitment."
+    }
+  }
+]

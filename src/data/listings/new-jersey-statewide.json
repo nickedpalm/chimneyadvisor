@@ -1,0 +1,216 @@
+[
+  {
+    "slug": "1-hour-chimney-new-jersey-statewide",
+    "name": "1 Hour Chimney",
+    "city": "new-jersey-statewide",
+    "state": "NJ",
+    "address": "",
+    "lat": 40.5335967,
+    "lng": -74.2986399,
+    "phone": "2020436832",
+    "website": "https://www.1hourchimney.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Family-owned residential chimney inspection, cleaning, and repair services. CSIA certified.",
+    "certifications": [],
+    "services": [
+      "chimney inspection",
+      "chimney cleaning",
+      "chimney repair"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:44:45",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.98,
+      "keywords": [
+        "professional",
+        "friendly",
+        "great pricing",
+        "knowledgeable",
+        "trustworthy",
+        "excellent service"
+      ],
+      "highlights": [
+        {
+          "text": "Tony and Besi are out to help you! The price, the professionalism, the guarantee of the job",
+          "sentiment": "positive"
+        },
+        {
+          "text": "These guys are pros. The people in the office pick up the phone and are straightforward and friendly",
+          "sentiment": "positive"
+        },
+        {
+          "text": "10/10 highly recommend we will certainly continue to use them for regular maintenance",
+          "sentiment": "positive"
+        },
+        {
+          "text": "I trusted them enough to be left alone in my home and they treated it like it was their own",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "1 Hour Chimney receives overwhelmingly positive reviews praising their professionalism, competitive pricing, friendly staff, and exceptional service quality with high customer loyalty."
+    }
+  },
+  {
+    "slug": "american-chimney-service-new-jersey-statewide",
+    "name": "American Chimney Service",
+    "city": "new-jersey-statewide",
+    "state": "NJ",
+    "address": "",
+    "lat": 40.5335967,
+    "lng": -74.2986399,
+    "phone": "201-358-2800",
+    "website": "https://www.americanchimneyservice.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Full-service chimney repair, cleaning, maintenance, and inspections for residential and commercial clients. Certified by Chimney Safety Institute of America.",
+    "certifications": [],
+    "services": [
+      "chimney inspections",
+      "chimney cleaning",
+      "chimney re-lining",
+      "caps and dampers"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:44:45",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.95,
+      "keywords": [
+        "polite",
+        "considerate",
+        "knowledgeable",
+        "quick service",
+        "quality work",
+        "professional"
+      ],
+      "highlights": [
+        {
+          "text": "Thank you so much for arranging to have the work done right away. The chimney looks great.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Your technicians were polite and considerate and his knowledge about all aspects of the chimney was great",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "American Chimney Service receives excellent feedback for fast, professional service, knowledgeable technicians, and high-quality workmanship that leaves customers satisfied."
+    }
+  },
+  {
+    "slug": "cornerstone-home-inspections-new-jersey-statewide",
+    "name": "Cornerstone Home Inspections",
+    "city": "new-jersey-statewide",
+    "state": "NJ",
+    "address": "",
+    "lat": 40.5335967,
+    "lng": -74.2986399,
+    "phone": "973-650-4151",
+    "website": "https://www.cornerstonehomeinspections.net",
+    "email": "cornerstoneinspections100@gmail.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Professional fireplace and chimney inspections, checking for damaged mortar, shifting constructions, cracks, and creosote build-up.",
+    "certifications": [],
+    "services": [
+      "chimney inspections",
+      "fireplace inspections",
+      "chimney liner inspections"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:44:45",
+    "sentiment": {
+      "label": "mixed",
+      "score": 0.5,
+      "keywords": [],
+      "highlights": [],
+      "summary": "Unable to analyze sentiment - no actual reviews provided, only website prompts to leave reviews."
+    }
+  },
+  {
+    "slug": "mark-jameson-chimney-contractors-new-jersey-statewide",
+    "name": "Mark Jameson Chimney Contractors",
+    "city": "new-jersey-statewide",
+    "state": "NJ",
+    "address": "",
+    "lat": 40.5335967,
+    "lng": -74.2986399,
+    "phone": "",
+    "website": "https://www.markjamesonchimney.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Expert chimney services including cleaning, repairs, and inspections. Certified technicians since 1964.",
+    "certifications": [],
+    "services": [
+      "chimney repair",
+      "chimney cleaning",
+      "chimney inspection"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:44:45",
+    "sentiment": null
+  },
+  {
+    "slug": "ryan-son-chimneys-new-jersey-statewide",
+    "name": "Ryan & Son Chimneys",
+    "city": "new-jersey-statewide",
+    "state": "NJ",
+    "address": "",
+    "lat": 40.5335967,
+    "lng": -74.2986399,
+    "phone": "2545352419",
+    "website": "https://www.ryanchimneynj.com",
+    "email": "605a7baede844d278b89dc95ae0a9123@sentry-next.wixpress.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Comprehensive chimney inspections with reports, cleaning, installation, repair, and restorations.",
+    "certifications": [],
+    "services": [
+      "chimney inspections",
+      "chimney cleaning",
+      "chimney repair"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:44:45",
+    "sentiment": null
+  }
+]

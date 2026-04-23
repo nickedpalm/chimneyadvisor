@@ -1,0 +1,33 @@
+[
+  {
+    "slug": "fergusons-chimney-service-canton",
+    "name": "Ferguson's Chimney Service",
+    "city": "canton",
+    "state": "OH",
+    "address": "",
+    "lat": 40.7985464,
+    "lng": -81.3749508,
+    "phone": "330-546-4499",
+    "website": "https://www.cantonchimney.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Certified, licensed, bonded, and insured chimney sweeps and inspections serving Canton, Stark County, Massillon, Alliance, and surrounding areas since 1983.",
+    "certifications": [],
+    "services": [
+      "chimney inspection",
+      "cleaning",
+      "certified sweeps"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:44:30",
+    "sentiment": null
+  }
+]

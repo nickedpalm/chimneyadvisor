@@ -1,0 +1,40 @@
+[
+  {
+    "slug": "chimcare-greenfield",
+    "name": "Chimcare",
+    "city": "greenfield",
+    "state": "WI",
+    "address": "Not provided",
+    "lat": 42.9596903,
+    "lng": -87.98132,
+    "phone": "Not provided",
+    "website": "https://www.chimcare.com",
+    "email": "harold@chimcare.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Comprehensive local chimney sweep and cleaning services in Greenfield, WI. Offers wood stove repair, gas fireplace installation, dryer vent cleaning, and chimney services.",
+    "certifications": [],
+    "services": [
+      "chimney sweep",
+      "chimney repair",
+      "fireplace installation",
+      "dryer vent cleaning"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:47:40",
+    "sentiment": {
+      "label": "mixed",
+      "score": 0.5,
+      "keywords": [],
+      "highlights": [],
+      "summary": "Insufficient review content provided to accurately assess Chimcare's sentiment and reputation."
+    }
+  }
+]

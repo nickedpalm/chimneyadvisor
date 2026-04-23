@@ -1,0 +1,281 @@
+[
+  {
+    "slug": "american-chimney-masonry-portland",
+    "name": "American Chimney & Masonry",
+    "city": "Portland",
+    "state": "OR",
+    "address": "",
+    "lat": 45.5202471,
+    "lng": -122.674194,
+    "phone": "503-644-0393",
+    "website": "https://american-chimney.com",
+    "email": "info@american-chimney.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "Leading provider of chimney repair, sweep, and fireplace services in Portland, Oregon.",
+    "certifications": [],
+    "services": [
+      "chimney repair",
+      "chimney sweep",
+      "fireplace services",
+      "chimney inspection"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:47:48",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.98,
+      "keywords": [
+        "knowledgeable",
+        "thorough",
+        "professional",
+        "excellent service",
+        "on-time",
+        "friendly",
+        "quality work"
+      ],
+      "highlights": [
+        {
+          "text": "Very knowledgable in all aspects of this work, thorough and helpful. Grateful to have had such exceptional service, highly recommend.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "American Chimney is an awesome company! He was friendly, patient, knowledgable, and creative. American Chimney does beautiful work!",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Five star, A+ service and work. In the forty years we have been in our home, we have experience very few such we-all-work-together crews.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Martin did a fantastic job blending in the new part and it looks great. He is an Artist!",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "American Chimney & Masonry has an exceptional reputation with overwhelmingly positive reviews praising their knowledgeable, thorough staff, quality workmanship, and outstanding customer service."
+    }
+  },
+  {
+    "slug": "bridgetown-chimney-and-masonry-llc-portland",
+    "name": "Bridgetown Chimney and Masonry LLC",
+    "city": "Portland",
+    "state": "OR",
+    "address": "",
+    "lat": 45.5202471,
+    "lng": -122.674194,
+    "phone": "",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "Chimney repair specialist serving Portland, OR.",
+    "certifications": [],
+    "services": [
+      "chimney repair",
+      "masonry"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:47:48",
+    "sentiment": null
+  },
+  {
+    "slug": "oregon-chimney-repair-cleaning-portland",
+    "name": "Oregon Chimney Repair & Cleaning",
+    "city": "Portland",
+    "state": "OR",
+    "address": "",
+    "lat": 45.5202471,
+    "lng": -122.674194,
+    "phone": "1776913678",
+    "website": "https://www.orechimney.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "Full-service chimney company offering expert chimney cleaning, masonry repair, cap installs, and Thermocrete relining since 1978.",
+    "certifications": [],
+    "services": [
+      "chimney cleaning",
+      "masonry repair",
+      "cap installation",
+      "chimney inspection"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:47:48",
+    "sentiment": null
+  },
+  {
+    "slug": "portland-chimney-portland",
+    "name": "Portland Chimney",
+    "city": "Portland",
+    "state": "OR",
+    "address": "",
+    "lat": 45.5202471,
+    "lng": -122.674194,
+    "phone": "122.5695310",
+    "website": "https://portlandchimneyinc.com",
+    "email": "info@portlandchimneyinc.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "Over 35 years of professional chimney repair, rebuilds, sweeps, and masonry services in the Portland Metro area, including historical restoration.",
+    "certifications": [],
+    "services": [
+      "chimney inspection",
+      "chimney repair",
+      "chimney sweep",
+      "masonry services"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:47:48",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.98,
+      "keywords": [
+        "professional",
+        "responsive",
+        "skilled craftsmen",
+        "excellent communication",
+        "reliable",
+        "efficient"
+      ],
+      "highlights": [
+        {
+          "text": "Portland Chimney and Masonry is the definition of skilled superb customer service.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "came through like heroes, and got us all fixed up in the midst of the holidays",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Always great to work with people who you can rely on 100%!",
+          "sentiment": "positive"
+        },
+        {
+          "text": "There was not a single glitch. I would highly recommend them.",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Portland Chimney maintains an exceptional reputation with universally positive reviews praising their skilled craftsmanship, responsive service, clear communication, and reliable professionalism across all customer interactions."
+    }
+  },
+  {
+    "slug": "portland-fireplace-and-chimney-inc-portland",
+    "name": "Portland Fireplace and Chimney Inc.",
+    "city": "Portland",
+    "state": "OR",
+    "address": "",
+    "lat": 45.5202471,
+    "lng": -122.674194,
+    "phone": "1698785383",
+    "website": "https://portlandfireplaceandchimney.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "Provides NFPA Level 2 fireplace and chimney inspections by CSIA-certified technicians throughout the Portland metropolitan area.",
+    "certifications": [],
+    "services": [
+      "chimney inspection",
+      "fireplace inspection",
+      "chimney repair"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:47:48",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.98,
+      "keywords": [
+        "professional",
+        "craftsmanship",
+        "attention to detail",
+        "clean work",
+        "personable",
+        "highly recommend"
+      ],
+      "highlights": [
+        {
+          "text": "Could not be more happy with the work.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "The craftsmanship and attention to detail were outstanding.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "I now have the peace of mind that our chimney is no longer a hazard",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Portland Fireplace and Chimney you have made a lifelong customer.",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Portland Fireplace and Chimney Inc. receives overwhelmingly positive sentiment with customers praising exceptional craftsmanship, professionalism, cleanliness, and the entire team's attention to detail."
+    }
+  },
+  {
+    "slug": "safe-chimney-portland",
+    "name": "Safe Chimney",
+    "city": "Portland",
+    "state": "OR",
+    "address": "8401 NE Halsey St, Suite 109, Portland, OR 97220",
+    "lat": 45.5202471,
+    "lng": -122.674194,
+    "phone": "(503) 461-2363",
+    "website": "https://www.safe-chimney.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "Chimney services with locations in Portland and Beaverton, OR.",
+    "certifications": [],
+    "services": [
+      "chimney sweep",
+      "chimney repair",
+      "chimney inspection"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:47:48",
+    "sentiment": null
+  }
+]

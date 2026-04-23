@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "chimney-doctors-of-colorado-conifer",
+    "name": "Chimney Doctors of Colorado",
+    "city": "conifer",
+    "state": "CO",
+    "address": "",
+    "lat": 39.5233424,
+    "lng": -105.305499,
+    "phone": "303-838-3009",
+    "website": "https://www.chimneydoctorsofcolorado.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "Offers chimney maintenance, dryer vent cleaning, masonry repairs, fireplace services, and installations for Central Colorado areas including Bailey, Conifer, Morrison, Evergreen, Golden, Pine, and Fairplay.",
+    "certifications": [],
+    "services": [
+      "chimney inspections",
+      "chimney sweeps",
+      "dryer vent cleaning",
+      "masonry repairs"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:46:09",
+    "sentiment": null
+  }
+]

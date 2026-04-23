@@ -1,0 +1,59 @@
+[
+  {
+    "slug": "valley-chimney-sweep-and-restoration-yorkville",
+    "name": "Valley Chimney Sweep and Restoration",
+    "city": "yorkville",
+    "state": "IL",
+    "address": "",
+    "lat": 41.6411409,
+    "lng": -88.4472948,
+    "phone": "1708116259",
+    "website": "https://www.valleychimney.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Family-owned chimney service serving Chicago west suburbs with certified sweeps, inspections, and restoration for over 40 years.",
+    "certifications": [],
+    "services": [],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:44:15",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.98,
+      "keywords": [
+        "professional",
+        "knowledgeable",
+        "honest",
+        "trustworthy",
+        "reasonable price",
+        "quality workmanship"
+      ],
+      "highlights": [
+        {
+          "text": "We appreciate their honesty and helpfulness; we will definitely be calling Valley Chimney Sweep in the future!",
+          "sentiment": "positive"
+        },
+        {
+          "text": "They restored my chimney that was crumbling after a different company 'fixed' it \u2013 and did an amazing job.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Never been up sold or told that my chimney requires extensive repair.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "They were fast, clean, dependable, professional, thorough, polite & very informative!",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Valley Chimney Sweep and Restoration has an exceptionally positive reputation with customers praising their expertise, honesty, fair pricing, and long-term reliability across multiple locations."
+    }
+  }
+]

@@ -1,0 +1,65 @@
+[
+  {
+    "slug": "adams-chimney-specialist-llc-vancouver",
+    "name": "Adams Chimney Specialist, LLC",
+    "city": "vancouver",
+    "state": "WA",
+    "address": "12308 NE 56th St, Ste 1306, Vancouver, WA 98682",
+    "lat": 45.6306954,
+    "lng": -122.6744557,
+    "phone": "(360) 980-9676",
+    "website": "https://achimneyspecialist.com",
+    "email": "achimneyspecialist@gmail.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Certified Chimney, Fireplace, and Masonry Contractor providing chimney sweeping, inspection, and repair",
+    "certifications": [],
+    "services": [
+      "chimney sweep",
+      "chimney inspection",
+      "chimney repair",
+      "fireplace installation",
+      "masonry repair"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:47:04",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.98,
+      "keywords": [
+        "professional",
+        "skilled workmanship",
+        "great customer service",
+        "fair pricing",
+        "reliable",
+        "attentive to detail"
+      ],
+      "highlights": [
+        {
+          "text": "Kurtis and Heather, the owners, are absolutely the best in customer service.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Justice and Coby performed the challenging labor with skill and professionalism.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Adams does good work, fair priced and their owners/employees work hard.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "They were very conscious of laying down blankets to avoid making a mess.",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Adams Chimney Specialist, LLC has an exceptional reputation with overwhelmingly positive reviews praising their skilled craftsmanship, fair pricing, professionalism, and outstanding customer service from owners to crew members."
+    }
+  }
+]

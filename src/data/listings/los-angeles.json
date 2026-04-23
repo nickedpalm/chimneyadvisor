@@ -1,0 +1,125 @@
+[
+  {
+    "slug": "chimney-saviors-inc-los-angeles",
+    "name": "Chimney Saviors Inc.",
+    "city": "Los Angeles",
+    "state": "CA",
+    "address": "",
+    "lat": 34.0536909,
+    "lng": -118.242766,
+    "phone": "(818) 618-0678",
+    "website": "https://www.chimneysaviors.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Offers chimney repair, cleaning, inspection, and installation services across Los Angeles and Ventura Counties, with over 28 years of experience and a 10-year labor and parts warranty.",
+    "certifications": [],
+    "services": [
+      "chimney inspections",
+      "repairs",
+      "cleaning",
+      "installations"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:43:37",
+    "sentiment": null
+  },
+  {
+    "slug": "la-rocca-chimney-check-los-angeles",
+    "name": "La Rocca Chimney Check",
+    "city": "Los Angeles",
+    "state": "CA",
+    "address": "",
+    "lat": 34.0536909,
+    "lng": -118.242766,
+    "phone": "8333333333",
+    "website": "https://www.chimneycheck.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Performs Level II fireplace and chimney inspections using state-of-the-art diagnostic equipment, including visual and video inspections, research on codes and manufacturers, unbiased as they do not perform repairs.",
+    "certifications": [],
+    "services": [
+      "Level II chimney inspections",
+      "video flue inspections"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:43:37",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.95,
+      "keywords": [
+        "professional",
+        "knowledgeable",
+        "trustworthy",
+        "detailed report",
+        "early arrival",
+        "expertise"
+      ],
+      "highlights": [
+        {
+          "text": "consummate professional who gives every inspection the highest degree of skill and expertise",
+          "sentiment": "positive"
+        },
+        {
+          "text": "extremely professional and a pleasure to work with",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Highly knowledgeable and easy to work with. Arrived early!",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Cons: None!",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "La Rocca Chimney Check receives overwhelmingly positive reviews praising John Le Baron's professionalism, expertise, and attention to detail, with customers highlighting trustworthiness and exceptional service quality."
+    }
+  },
+  {
+    "slug": "the-chimney-experts-los-angeles",
+    "name": "The Chimney Experts",
+    "city": "Los Angeles",
+    "state": "CA",
+    "address": "",
+    "lat": 34.0536909,
+    "lng": -118.242766,
+    "phone": "1930835734",
+    "website": "https://thechimneyexperts.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Provides comprehensive fireplace and chimney inspections (Levels 1, 2, and 3), sweeps, repairs, replacements, and installs for wood-burning and gas fireplaces. Certified, licensed (CSLB #948720), and bonded, serving Los Angeles County and Ventura County.",
+    "certifications": [],
+    "services": [
+      "Level 1-3 inspections",
+      "rotary chimney sweeps",
+      "fireplace and chimney repairs"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:43:37",
+    "sentiment": null
+  }
+]

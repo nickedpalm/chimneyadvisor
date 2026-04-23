@@ -1,0 +1,33 @@
+[
+  {
+    "slug": "arvin-masonry-noblesville",
+    "name": "Arvin Masonry",
+    "city": "noblesville",
+    "state": "IN",
+    "address": "",
+    "lat": 40.0460881,
+    "lng": -86.0139854,
+    "phone": "",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Experienced masonry contractor specializing in chimney repair, tuckpointing, and restoration in the greater Indianapolis area.",
+    "certifications": [],
+    "services": [
+      "chimney repair",
+      "masonry repair",
+      "tuckpointing"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:47:23",
+    "sentiment": null
+  }
+]

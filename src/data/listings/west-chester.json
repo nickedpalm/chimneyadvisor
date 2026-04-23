@@ -1,0 +1,64 @@
+[
+  {
+    "slug": "chadds-ford-chimney-sweeps-of-pennsylvania-west-chester",
+    "name": "Chadds Ford Chimney Sweeps of Pennsylvania",
+    "city": "west-chester",
+    "state": "PA",
+    "address": "",
+    "lat": 39.9597389,
+    "lng": -75.6044609,
+    "phone": "(610) 388-1316",
+    "website": "https://chaddsfordchimney.com",
+    "email": "info@chaddsfordchimney.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "CSIA certified chimney service providing cleaning, sweeps, repairs, inspections, liners, dryer vents, and air ducts in West Chester and surrounding areas since the 1970s.",
+    "certifications": [],
+    "services": [
+      "chimney cleaning",
+      "inspections",
+      "repairs",
+      "liners"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:44:23",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.95,
+      "keywords": [
+        "prompt",
+        "efficient",
+        "clean",
+        "professional",
+        "responsive",
+        "thorough"
+      ],
+      "highlights": [
+        {
+          "text": "Kevin was clean, prompt and efficient...you would never know they were there",
+          "sentiment": "positive"
+        },
+        {
+          "text": "nice enough to come right out, so the time factor of responding to a client is wonderful",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Cost wise \u2013 thought a bit high but worth it",
+          "sentiment": "positive"
+        },
+        {
+          "text": "This was my second time using Chadds Ford Chimney Sweep",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Chadds Ford Chimney Sweeps maintains an excellent reputation with consistently positive reviews praising their prompt service, professional staff, cleanliness, and customer responsiveness, despite occasional concerns about pricing."
+    }
+  }
+]

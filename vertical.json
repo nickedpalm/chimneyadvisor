@@ -1,0 +1,167 @@
+{
+  "name": "Chimney Inspectors",
+  "brandName": "ChimneyAdvisor",
+  "slug": "chimneyadvisor",
+  "domain": "chimneyadvisor.com",
+  "siteUrl": "https://chimneyadvisor.com",
+  "tagline": "Find certified chimney inspectors near you.",
+  "description": "The most comprehensive directory of CSIA-certified chimney inspectors, sweeps, and repair specialists in the United States.",
+  "jobValue": "$150-500 per inspection",
+  "industry": "home_services",
+  "primaryKeyword": "chimney inspector",
+  "secondaryKeywords": [
+    "chimney sweep",
+    "chimney cleaning service",
+    "fireplace inspection",
+    "level 2 chimney inspection",
+    "CSIA certified chimney sweep",
+    "chimney repair contractor"
+  ],
+  "certifications": [
+    "CSIA Certified Chimney Sweep",
+    "CSIA Certified Chimney Professional",
+    "NCSG Member (National Chimney Sweep Guild)",
+    "F.I.R.E. Service Certified",
+    "CSIA Certified Dryer Exhaust Technician (CDET)"
+  ],
+  "extraFields": [],
+  "cityPagePromptContext": "Chimney inspectors and sweeps examine, clean, and repair chimneys, fireplaces,\nand venting systems. CSIA-certified professionals perform Level 1 (annual visual)\nand Level 2 (real estate transaction, camera scan) inspections to identify\ncreosote buildup, flue damage, and fire or CO hazards. Homeowners hire them\nannually for maintenance and during home-sale inspection periods.\n",
+  "contactEmail": "contact@chimneyadvisor.com",
+  "buyerPersona": "homeowners",
+  "servicePhrase": "chimney inspection",
+  "primaryCredential": "CSIA",
+  "buyerSearchContext": "when buying or selling a home, or before winter heating season",
+  "editorialAuthor": {
+    "name": "Nick Palmer",
+    "title": "Founder & Lead Researcher",
+    "bio": "Nick built this directory to help homeowners find certified chimney inspectors without sorting through unverified listings \u2014 a problem he ran into during his own home maintenance projects.",
+    "linkedin": "https://linkedin.com/in/nickedpalmer"
+  },
+  "stripeSponsoredLink": "",
+  "stripeCityProLink": "",
+  "stripeFeaturedMonthlyLink": "https://buy.stripe.com/00wcN4azofS895qfaNa3u38",
+  "stripeFeaturedAnnualLink": "https://buy.stripe.com/fZu6oG4b0gWc4Pa1jXa3u39",
+  "stripeCityProMonthlyLink": "https://buy.stripe.com/fZubJ0cHwcFW0yUbYBa3u3a",
+  "stripeCityProAnnualLink": "https://buy.stripe.com/7sY8wOePE21idlG8Mpa3u3b",
+  "stripeFeaturedProductId": "prod_UO1A3kvda0l36y",
+  "stripeCityProProductId": "prod_UO1ATa2zU6NcSv",
+  "stripeFeaturedMonthlyPriceId": "price_1TPF7vCIgRyRDQ2Pv5pzTNsO",
+  "stripeFeaturedAnnualPriceId": "price_1TPF7wCIgRyRDQ2PM5dauv4M",
+  "stripeCityProMonthlyPriceId": "price_1TPF7yCIgRyRDQ2Pk1vE1JOJ",
+  "stripeCityProAnnualPriceId": "price_1TPF80CIgRyRDQ2PjDZ9wgFj",
+  "pricing": {
+    "featuredMonthlyUsd": 49,
+    "featuredAnnualUsd": 441,
+    "cityProMonthlyUsd": 149,
+    "cityProAnnualUsd": 1341
+  },
+  "listmonkListId": "17",
+  "listmonkTplMagicLink": "26",
+  "listmonkTplLeadNotify": "27",
+  "listmonkTplGuideDelivery": "28",
+  "ga4MeasurementId": "G-L7ECTL84VW",
+  "turnstileSitekey": "",
+  "turnsiteSitekey": "",
+  "googleAnalyticsId": "G-L7ECTL84VW",
+  "foundedYear": 2026,
+  "listings": {
+    "schema": [
+      {
+        "key": "csia_certified",
+        "type": "boolean",
+        "label": "CSIA Certified Chimney Sweep (CCS)",
+        "display": "badge",
+        "facet": true,
+        "scrape_hint": "Look for 'CSIA', 'Certified Chimney Sweep', 'CCS' badge/logo in credentials section, footer, or about page"
+      },
+      {
+        "key": "advanced_certification",
+        "type": "enum",
+        "label": "Advanced Certification",
+        "display": "badge",
+        "facet": true,
+        "enum": [
+          "csia_specialist",
+          "ncsg_professional",
+          "fire_certified",
+          "none"
+        ],
+        "scrape_hint": "Search for 'CSIA Specialist', 'CSP', 'NCSG', 'CCP', 'F.I.R.E. Certified' in credentials, certifications section, or headers"
+      },
+      {
+        "key": "services_offered",
+        "type": "multi_enum",
+        "label": "Services Offered",
+        "display": "pill_list",
+        "facet": true,
+        "enum": [
+          "inspection",
+          "cleaning",
+          "repair",
+          "relining",
+          "waterproofing",
+          "animal_removal",
+          "camera_inspection",
+          "dryer_vent"
+        ],
+        "scrape_hint": "Extract from services menu, service list sections, or navigation. Look for 'Inspection', 'Sweeping', 'Cleaning', 'Repair', 'Chimney Liner', 'Waterproofing', 'Animal Removal', 'Video Inspection', 'Dryer Vent'"
+      },
+      {
+        "key": "years_in_business",
+        "type": "number",
+        "label": "Years in Business",
+        "display": "text",
+        "facet": false,
+        "unit": "years",
+        "scrape_hint": "Look for 'established', 'since [year]', 'serving [area] for X years' in about section or footer. Calculate from founding year if given"
+      },
+      {
+        "key": "emergency_service",
+        "type": "boolean",
+        "label": "Emergency Service Available",
+        "display": "badge",
+        "facet": true,
+        "scrape_hint": "Search for '24/7', 'emergency', 'same day', 'urgent service' in headers, service descriptions, or contact sections"
+      },
+      {
+        "key": "insurance_accepted",
+        "type": "boolean",
+        "label": "Insurance Claims Assistance",
+        "display": "badge",
+        "facet": true,
+        "scrape_hint": "Look for 'insurance', 'work with insurance', 'claims assistance', 'insurance accepted' in payment or service information"
+      },
+      {
+        "key": "inspection_types",
+        "type": "multi_enum",
+        "label": "Inspection Levels",
+        "display": "pill_list",
+        "facet": true,
+        "enum": [
+          "level_1",
+          "level_2",
+          "level_3",
+          "pre_purchase",
+          "pre_sale"
+        ],
+        "scrape_hint": "Extract 'Level 1', 'Level 2', 'Level 3', 'NFPA 211', 'pre-purchase inspection', 'real estate inspection' from service descriptions"
+      },
+      {
+        "key": "nfpa_compliant",
+        "type": "boolean",
+        "label": "NFPA 211 Compliant",
+        "display": "badge",
+        "facet": true,
+        "scrape_hint": "Search for 'NFPA 211', 'NFPA', 'fire code compliant', 'code compliance' in credentials, services, or about sections"
+      },
+      {
+        "key": "video_inspection",
+        "type": "boolean",
+        "label": "Video Camera Inspection",
+        "display": "badge",
+        "facet": true,
+        "scrape_hint": "Look for 'video inspection', 'camera inspection', 'CCTV', 'visual documentation' in services or technology sections"
+      }
+    ]
+  }
+}

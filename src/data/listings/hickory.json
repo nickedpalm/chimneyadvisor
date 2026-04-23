@@ -1,0 +1,33 @@
+[
+  {
+    "slug": "chimney-sweep-plus-hickory",
+    "name": "Chimney Sweep Plus",
+    "city": "hickory",
+    "state": "NC",
+    "address": "",
+    "lat": 35.7333312,
+    "lng": -81.3442915,
+    "phone": "",
+    "website": "https://chimneysweepplus.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "Chimney inspections, cleaning, repairs, and leak fixing serving Hickory and surrounding communities.",
+    "certifications": [],
+    "services": [
+      "chimney inspections",
+      "chimney sweeps",
+      "repairs"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:45:01",
+    "sentiment": null
+  }
+]

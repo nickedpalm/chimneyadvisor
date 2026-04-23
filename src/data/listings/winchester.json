@@ -1,0 +1,35 @@
+[
+  {
+    "slug": "winchester-chimney-fireplace-services-winchester",
+    "name": "Winchester Chimney & Fireplace Services",
+    "city": "winchester",
+    "state": "NV",
+    "address": "Not provided",
+    "lat": 36.1397715,
+    "lng": -115.1317321,
+    "phone": "Not provided",
+    "website": "https://www.chimneyfireplacewinchester.com/industrial-chimney-services-winchester/",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Specialists in industrial chimney inspection, maintenance, repair and installation services for concrete, brick and steel industrial chimneys and flare stacks",
+    "certifications": [],
+    "services": [
+      "industrial chimney inspection",
+      "industrial chimney maintenance",
+      "industrial chimney repair",
+      "industrial chimney installation",
+      "chimney dismantling"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:48:35",
+    "sentiment": null
+  }
+]

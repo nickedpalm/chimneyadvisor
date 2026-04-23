@@ -1,0 +1,33 @@
+[
+  {
+    "slug": "laplace-chimney-fireplace-services-laplace",
+    "name": "Laplace Chimney & Fireplace Services",
+    "city": "laplace",
+    "state": "LA",
+    "address": "",
+    "lat": 30.0715993,
+    "lng": -90.4663589,
+    "phone": "(985) 466-8572",
+    "website": "https://www.chimneyfireplacelaplace.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Fully licensed and insured provider of 24/7 chimney inspection, repair, and installation services with expert knowledge in heating and fireplace matters.",
+    "certifications": [],
+    "services": [
+      "chimney inspection",
+      "chimney repair",
+      "fireplace services"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:47:54",
+    "sentiment": null
+  }
+]

@@ -1,0 +1,33 @@
+[
+  {
+    "slug": "jl-chimney-stewartstown",
+    "name": "J&L Chimney",
+    "city": "stewartstown",
+    "state": "PA",
+    "address": "",
+    "lat": 39.7537146,
+    "lng": -76.5913571,
+    "phone": "",
+    "website": "https://www.jlchimneyservices.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "CSIA certified chimney service technicians serving residential and commercial customers in Pennsylvania and Maryland with cleaning, repairs, and inspections.",
+    "certifications": [],
+    "services": [
+      "chimney cleaning",
+      "inspections",
+      "repairs"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:44:23",
+    "sentiment": null
+  }
+]

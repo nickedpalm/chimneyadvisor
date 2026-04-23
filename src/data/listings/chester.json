@@ -1,0 +1,48 @@
+[
+  {
+    "slug": "chim-chimney-cleaning-inspection-repair-chester",
+    "name": "Chim Chimney Cleaning, Inspection & Repair",
+    "city": "chester",
+    "state": "VA",
+    "address": "14442 Woodleigh Dr., Chester, VA 23831",
+    "lat": 37.3562229,
+    "lng": -77.4460583,
+    "phone": "804-404-8791",
+    "website": "https://chimchimneychimneycleaning.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 5.0,
+    "review_count": 0,
+    "description": "Chimney cleaning, inspection, and repair services in Richmond area. Home Improvement Contracting Class A license VA #2705160689.",
+    "certifications": [],
+    "services": [
+      "chimney inspections",
+      "chimney sweeps",
+      "fireplace services"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:45:09",
+    "sentiment": {
+      "label": "positive",
+      "score": 1.0,
+      "keywords": [
+        "chimney inspections",
+        "chimney sweeps",
+        "fireplace services"
+      ],
+      "highlights": [
+        {
+          "text": "Certified technicians",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Chimney cleaning, inspection, and repair services in Richmond area. Home Improvement Contracting Class A license VA #2705160689."
+    }
+  }
+]

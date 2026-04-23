@@ -1,0 +1,62 @@
+[
+  {
+    "slug": "fireheart-chimney-southeastern-kentucky",
+    "name": "FireHeart Chimney",
+    "city": "southeastern-kentucky",
+    "state": "KY",
+    "address": "Not provided",
+    "lat": 37.9820225,
+    "lng": -84.4838266,
+    "phone": "Not provided",
+    "website": "https://fireheartchimney.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Local, family-owned, fully insured business with CSIA certified chimney sweeps and technicians. Only certified chimney professionals in Southeastern Kentucky.",
+    "certifications": [],
+    "services": [
+      "sweeping",
+      "camera inspections",
+      "chimney repairs",
+      "water proofing",
+      "wood burning stove servicing and installation",
+      "masonry repairs",
+      "roof repairs"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:48:45",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.75,
+      "keywords": [
+        "sweeping",
+        "camera inspections",
+        "chimney repairs",
+        "water proofing",
+        "wood burning stove servicing and installation"
+      ],
+      "highlights": [
+        {
+          "text": "CSIA certified professionals",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Family-owned",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Fully insured",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Local, family-owned, fully insured business with CSIA certified chimney sweeps and technicians. Only certified chimney professionals in Southeastern Kentucky."
+    }
+  }
+]

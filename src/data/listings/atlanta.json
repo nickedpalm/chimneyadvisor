@@ -1,0 +1,302 @@
+[
+  {
+    "slug": "atlanta-chimney-doctor-atlanta",
+    "name": "Atlanta Chimney Doctor",
+    "city": "Atlanta",
+    "state": "GA",
+    "address": "",
+    "lat": 33.7544657,
+    "lng": -84.3898151,
+    "phone": "",
+    "website": "https://atlantachimneydoctor.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "CSIA certified provider of chimney and fireplace services with over 30 years experience serving the Atlanta metro area.",
+    "certifications": [],
+    "services": [
+      "chimney cleaning",
+      "inspections",
+      "repairs",
+      "leak fixes"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:44:38",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.75,
+      "keywords": [
+        "chimney cleaning",
+        "inspections",
+        "repairs",
+        "leak fixes"
+      ],
+      "highlights": [
+        {
+          "text": "Exceptional services and high-quality products for 30+ years",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "CSIA certified provider of chimney and fireplace services with over 30 years experience serving the Atlanta metro area."
+    }
+  },
+  {
+    "slug": "chimney-mikes-chimney-sweeps-llc-atlanta",
+    "name": "Chimney Mike's Chimney Sweeps, LLC",
+    "city": "Atlanta",
+    "state": "GA",
+    "address": "",
+    "lat": 33.7544657,
+    "lng": -84.3898151,
+    "phone": "9841235896",
+    "website": "https://www.chimneymike.com",
+    "email": "605a7baede844d278b89dc95ae0a9123@sentry-next.wixpress.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Chimney sweep and maintenance service focusing on fireplace safety and efficiency in the Atlanta Metro area.",
+    "certifications": [],
+    "services": [
+      "chimney sweeping",
+      "inspections",
+      "fireplace maintenance"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:44:38",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.75,
+      "keywords": [
+        "chimney sweeping",
+        "inspections",
+        "fireplace maintenance"
+      ],
+      "highlights": [
+        {
+          "text": "Essential for home safety and efficiency",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Chimney sweep and maintenance service focusing on fireplace safety and efficiency in the Atlanta Metro area."
+    }
+  },
+  {
+    "slug": "chimney-solutions-atlanta",
+    "name": "Chimney Solutions",
+    "city": "Atlanta",
+    "state": "GA",
+    "address": "",
+    "lat": 33.7544657,
+    "lng": -84.3898151,
+    "phone": "770-691-6707",
+    "website": "https://www.chimneysolutions.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Chimney service company with 20+ years experience offering cleanings, inspections, and repairs in the Greater Atlanta area.",
+    "certifications": [],
+    "services": [
+      "chimney cleanings",
+      "inspections",
+      "masonry repair",
+      "liners"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:44:38",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.75,
+      "keywords": [
+        "chimney cleanings",
+        "inspections",
+        "masonry repair",
+        "liners"
+      ],
+      "highlights": [
+        {
+          "text": "Strong reputation for reliability and quality",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Real reviews confirm best in area",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Chimney service company with 20+ years experience offering cleanings, inspections, and repairs in the Greater Atlanta area."
+    }
+  },
+  {
+    "slug": "cunningham-and-sons-chimney-services-llc-atlanta",
+    "name": "Cunningham And Sons Chimney Services, LLC",
+    "city": "Atlanta",
+    "state": "GA",
+    "address": "",
+    "lat": 33.7544657,
+    "lng": -84.3898151,
+    "phone": "",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Chimney and fireplace specialists serving Metro Atlanta and surrounding counties for over 14 years, fully licensed and insured with CSIA certified technicians.",
+    "certifications": [],
+    "services": [
+      "chimney inspections",
+      "cleanings",
+      "repairs",
+      "relining"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:44:38",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.75,
+      "keywords": [
+        "chimney inspections",
+        "cleanings",
+        "repairs",
+        "relining"
+      ],
+      "highlights": [
+        {
+          "text": "Superb service for the past 14 years",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Customer satisfaction guaranteed",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Chimney and fireplace specialists serving Metro Atlanta and surrounding counties for over 14 years, fully licensed and insured with CSIA certified technicians."
+    }
+  },
+  {
+    "slug": "project-chimney-llc-atlanta",
+    "name": "Project Chimney, LLC",
+    "city": "Atlanta",
+    "state": "GA",
+    "address": "",
+    "lat": 33.7544657,
+    "lng": -84.3898151,
+    "phone": "1774674162",
+    "website": "https://projectchimney.com",
+    "email": "info@projectchimney.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "CSIA certified chimney service company with over 10 years experience in sweeping, inspecting, repairing, and installing in Metro Atlanta.",
+    "certifications": [],
+    "services": [
+      "chimney sweeping",
+      "inspections",
+      "relining",
+      "masonry repairs",
+      "stove installation"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:44:38",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.75,
+      "keywords": [
+        "chimney sweeping",
+        "inspections",
+        "relining",
+        "masonry repairs",
+        "stove installation"
+      ],
+      "highlights": [
+        {
+          "text": "Experts on sweeping and inspecting to national standards",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "CSIA certified chimney service company with over 10 years experience in sweeping, inspecting, repairing, and installing in Metro Atlanta."
+    }
+  },
+  {
+    "slug": "southern-chimneys-atlanta",
+    "name": "Southern Chimneys",
+    "city": "Atlanta",
+    "state": "GA",
+    "address": "",
+    "lat": 33.7544657,
+    "lng": -84.3898151,
+    "phone": "5053343791",
+    "website": "https://southernchimneys.com",
+    "email": "info@southernchimneys.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 500,
+    "description": "Full-service fireplace and chimney company offering cleaning, repair, inspections, gas fireplace service, installations, and restorations.",
+    "certifications": [],
+    "services": [
+      "chimney cleaning",
+      "repairs",
+      "inspections",
+      "installations"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:44:38",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.75,
+      "keywords": [
+        "chimney cleaning",
+        "repairs",
+        "inspections",
+        "installations"
+      ],
+      "highlights": [
+        {
+          "text": "Over 500 5-star reviews",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Homeowners trust our team with chimney services",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Full-service fireplace and chimney company offering cleaning, repair, inspections, gas fireplace service, installations, and restorations."
+    }
+  }
+]

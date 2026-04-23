@@ -1,0 +1,32 @@
+[
+  {
+    "slug": "fully-involved-vent-cleaning-youngsville",
+    "name": "Fully Involved Vent Cleaning",
+    "city": "youngsville",
+    "state": "NC",
+    "address": "1511 Sid Mitchell Road, Youngsville, NC 27596",
+    "lat": 36.0247769,
+    "lng": -78.4767034,
+    "phone": "(919) 497-7584",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "CSIA-certified chimney inspection and vent cleaning services.",
+    "certifications": [],
+    "services": [
+      "chimney inspections",
+      "vent cleaning"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:45:01",
+    "sentiment": null
+  }
+]

@@ -1,0 +1,33 @@
+[
+  {
+    "slug": "clean-sweeps-of-michigan-chelsea",
+    "name": "Clean Sweeps of Michigan",
+    "city": "chelsea",
+    "state": "MI",
+    "address": "",
+    "lat": 42.3180163,
+    "lng": -84.020224,
+    "phone": "",
+    "website": "https://www.cleansweeps.com/locations/michigan-locations/chelsea-mi/",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "Provides chimney sweeping, inspection, masonry repairs, new construction, dryer vent cleaning, and product installation in Chelsea and surrounding areas.",
+    "certifications": [],
+    "services": [
+      "chimney sweeping",
+      "inspection",
+      "masonry repairs"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:47:30",
+    "sentiment": null
+  }
+]

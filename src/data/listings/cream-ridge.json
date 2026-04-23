@@ -1,0 +1,32 @@
+[
+  {
+    "slug": "all-season-chimney-cleaning-repairs-inc-cream-ridge",
+    "name": "All Season Chimney Cleaning & Repairs, Inc.",
+    "city": "cream-ridge",
+    "state": "NJ",
+    "address": "163 Burlington Path Rd Ste K, Cream Ridge, NJ 08514-1622",
+    "lat": 40.1312275,
+    "lng": -74.5350037,
+    "phone": "",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Chimney cleaning and repair services.",
+    "certifications": [],
+    "services": [
+      "chimney cleaning",
+      "chimney repair"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:44:45",
+    "sentiment": null
+  }
+]

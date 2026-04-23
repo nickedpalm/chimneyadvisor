@@ -1,0 +1,31 @@
+[
+  {
+    "slug": "wnc-chimney-solutions-llc-waynesville",
+    "name": "WNC Chimney Solutions LLC",
+    "city": "waynesville",
+    "state": "NC",
+    "address": "2734 Dellwood Rd, Waynesville, NC 28786",
+    "lat": 35.522707,
+    "lng": -82.9808566,
+    "phone": "(828) 400-6253",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "CSIA-certified chimney services including inspections in Western NC.",
+    "certifications": [],
+    "services": [
+      "chimney inspections"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:45:01",
+    "sentiment": null
+  }
+]

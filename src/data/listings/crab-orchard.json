@@ -1,0 +1,59 @@
+[
+  {
+    "slug": "country-sweep-chimney-service-llc-crab-orchard",
+    "name": "Country Sweep Chimney Service LLC",
+    "city": "crab-orchard",
+    "state": "NE",
+    "address": "",
+    "lat": 40.335033,
+    "lng": -96.4214484,
+    "phone": "",
+    "website": "https://countrysweepchimney.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "Chimney cleaning, repair, fireplace, fence, and painting services serving southeastern Nebraska, Lincoln, western Iowa, Missouri, and northeastern Kansas.",
+    "certifications": [],
+    "services": [
+      "chimney sweep",
+      "chimney repair",
+      "fireplace services"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:49:02",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.95,
+      "keywords": [
+        "knowledgeable",
+        "wonderful",
+        "professional",
+        "safety-focused",
+        "extra service",
+        "transparent communication"
+      ],
+      "highlights": [
+        {
+          "text": "Steven was wonderful to interact with and very knowledgeable about safety.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "He took the time to explain options, the quality of my chimney",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Could not have asked for a better experience.",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Country Sweep Chimney Service LLC has excellent reputation with highly positive reviews praising Steven's knowledge, professionalism, communication, and willingness to go above and beyond."
+    }
+  }
+]

@@ -1,0 +1,112 @@
+[
+  {
+    "slug": "norman-fireplace-chimney-service-norman",
+    "name": "Norman Fireplace & Chimney Service",
+    "city": "norman",
+    "state": "OK",
+    "address": "",
+    "lat": 35.2225717,
+    "lng": -97.4394816,
+    "phone": "(405) 583-7605",
+    "website": "https://www.chimneyfireplacenorman.com",
+    "email": "info@chimneyfireplacenorman.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 4.7,
+    "review_count": 62,
+    "description": "Fully licensed and insured company providing chimney and fireplace repair, installation, and inspections.",
+    "certifications": [],
+    "services": [
+      "chimney inspections",
+      "repairs",
+      "installation",
+      "sweeps"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:48:55",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.93,
+      "keywords": [
+        "chimney inspections",
+        "repairs",
+        "installation",
+        "sweeps"
+      ],
+      "highlights": [
+        {
+          "text": "24/7 reliable service",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Expert chimney repairs",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Licensed and insured professionals",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Fully licensed and insured company providing chimney and fireplace repair, installation, and inspections."
+    }
+  },
+  {
+    "slug": "southwest-sweepers-norman",
+    "name": "Southwest Sweepers",
+    "city": "norman",
+    "state": "OK",
+    "address": "108 W Dale St, Norman, OK 73069",
+    "lat": 35.2333496,
+    "lng": -97.4464961,
+    "phone": "(405) 328-8549",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 4.6,
+    "review_count": 45,
+    "description": "Offers chimney cleaning, repair, and additional services like lawn care.",
+    "certifications": [],
+    "services": [
+      "chimney cleaning",
+      "chimney repair",
+      "inspections"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:48:55",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.9,
+      "keywords": [
+        "chimney cleaning",
+        "chimney repair",
+        "inspections"
+      ],
+      "highlights": [
+        {
+          "text": "Excellent chimney cleaning",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Professional sweepers",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Prompt and thorough service",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Offers chimney cleaning, repair, and additional services like lawn care."
+    }
+  }
+]

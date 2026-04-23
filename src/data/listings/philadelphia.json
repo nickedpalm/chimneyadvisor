@@ -1,0 +1,154 @@
+[
+  {
+    "slug": "bricks-chimney-services-philadelphia",
+    "name": "Bricks Chimney Services",
+    "city": "Philadelphia",
+    "state": "NJ",
+    "address": "",
+    "lat": 40.039794,
+    "lng": -74.9590355,
+    "phone": "",
+    "website": "https://www.fixedbybricks.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Chimney cleaning, waterproofing, installation, and repair services in South Jersey.",
+    "certifications": [],
+    "services": [
+      "chimney cleaning",
+      "chimney repair",
+      "chimney installation"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:44:45",
+    "sentiment": null
+  },
+  {
+    "slug": "chimney-cricket-philadelphia",
+    "name": "Chimney Cricket",
+    "city": "Philadelphia",
+    "state": "PA",
+    "address": "",
+    "lat": 39.9527237,
+    "lng": -75.1635262,
+    "phone": "1776793652",
+    "website": "https://chimneycricket.net",
+    "email": "wedochimneys@gmail.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "Affordable chimney services for over 30 years in Greater Philadelphia area, including restoration, repairs, inspections, and sweeping.",
+    "certifications": [],
+    "services": [
+      "inspections",
+      "repairs",
+      "restoration",
+      "sweeping"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:44:23",
+    "sentiment": null
+  },
+  {
+    "slug": "chimney-scientists-philadelphia",
+    "name": "Chimney Scientists",
+    "city": "Philadelphia",
+    "state": "PA",
+    "address": "",
+    "lat": 39.9527237,
+    "lng": -75.1635262,
+    "phone": "",
+    "website": "https://chimneyscientists.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "Full-service chimney company serving eastern Pennsylvania including Philadelphia, Montgomery, Bucks, Chester, Delaware, Lehigh, Carbon, and Monroe counties with inspections, cleanings, repairs, and installations.",
+    "certifications": [],
+    "services": [
+      "inspections",
+      "cleanings",
+      "repairs",
+      "installations"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:44:23",
+    "sentiment": null
+  },
+  {
+    "slug": "clean-sweep-chimney-services-llc-philadelphia",
+    "name": "Clean Sweep Chimney Services LLC",
+    "city": "Philadelphia",
+    "state": "PA",
+    "address": "",
+    "lat": 39.9527237,
+    "lng": -75.1635262,
+    "phone": "(717) 259-7037",
+    "website": "https://www.cleansweepchimneyservicesllc.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "Professional chimney cleaning and repair services throughout South Central Pennsylvania, with owner-certified technician providing over 25 years of experience.",
+    "certifications": [],
+    "services": [
+      "chimney cleaning",
+      "repairs",
+      "inspections"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:44:23",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.95,
+      "keywords": [
+        "professional",
+        "courteous",
+        "meticulous",
+        "thorough",
+        "reliable",
+        "exceptional"
+      ],
+      "highlights": [
+        {
+          "text": "courteous, professional, and meticulous from scheduling to job completion",
+          "sentiment": "positive"
+        },
+        {
+          "text": "exceptional and the only one I will have service my chimney in the future",
+          "sentiment": "positive"
+        },
+        {
+          "text": "They will surpass your expectations and you will be blessed by the results",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Clean Sweep Chimney Services has an excellent reputation with consistently positive reviews praising their professionalism, thoroughness, and exceptional customer service over many years."
+    }
+  }
+]

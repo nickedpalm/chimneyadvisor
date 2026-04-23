@@ -1,0 +1,35 @@
+[
+  {
+    "slug": "sunrise-manor-fireplace-chimney-service-sunrise-manor",
+    "name": "Sunrise Manor Fireplace & Chimney Service",
+    "city": "sunrise-manor",
+    "state": "NV",
+    "address": "Not provided",
+    "lat": 36.1843875,
+    "lng": -115.0278741,
+    "phone": "Not provided",
+    "website": "https://www.chimneyfireplacesunrisemanor.com/fireplace-safety-inspection-sunrise-manor-nv/",
+    "email": "info@chimneyfireplacesunrisemanor.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Fully licensed and insured chimney and fireplace repair and installation company offering fireplace safety inspections and 24/7 services",
+    "certifications": [],
+    "services": [
+      "fireplace safety inspection",
+      "chimney inspection",
+      "fireplace repair",
+      "chimney repair",
+      "installation"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:48:35",
+    "sentiment": null
+  }
+]

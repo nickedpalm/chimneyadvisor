@@ -1,0 +1,65 @@
+[
+  {
+    "slug": "chelseas-chimney-gaithersburg",
+    "name": "Chelsea's Chimney",
+    "city": "gaithersburg",
+    "state": "MD",
+    "address": "",
+    "lat": 39.1399187,
+    "lng": -77.1929215,
+    "phone": "301-960-9563",
+    "website": "https://chelseaschimney.com",
+    "email": "info@chelseaschimney.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Chimney and fireplace inspections, repair services, sweeping, caps, liners, and rebuilds in Montgomery County and surrounding areas.",
+    "certifications": [],
+    "services": [
+      "inspections",
+      "sweeping",
+      "repairs",
+      "liners",
+      "caps"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:45:23",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.98,
+      "keywords": [
+        "professional",
+        "on-time",
+        "excellent work quality",
+        "responsive",
+        "honest",
+        "great pricing"
+      ],
+      "highlights": [
+        {
+          "text": "Chelsea's Chimney is the BEST! now it works like new.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Everyone was on time and made sure everything was clean after they were done.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Greg was extremely personable and honest from the moment he came out.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Pete and Brian were respectful, professional, and willing to answer all questions. 10/10",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Chelsea's Chimney has an overwhelmingly positive reputation with consistently praised professionalism, punctuality, quality workmanship, and honest transparent service across all customer interactions."
+    }
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "slug": "chimney-works-roanoke",
+    "name": "Chimney Works",
+    "city": "roanoke",
+    "state": "VA",
+    "address": "",
+    "lat": 37.270973,
+    "lng": -79.9414313,
+    "phone": "4997070884",
+    "website": "https://chimneyworksva.com",
+    "email": "chimneyworksservice@gmail.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Chimney inspections, cleaning, and repairs founded by Ronnie Hall in 1990/1991. Level one inspections at $150.",
+    "certifications": [],
+    "services": [
+      "level one chimney inspections",
+      "chimney cleaning",
+      "repairs and estimates"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:45:09",
+    "sentiment": {
+      "label": "no data",
+      "score": 0.5,
+      "keywords": [],
+      "highlights": [],
+      "summary": "Unable to analyze sentiment - no customer reviews were provided in the submitted content."
+    }
+  }
+]

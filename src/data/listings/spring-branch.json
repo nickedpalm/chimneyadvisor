@@ -1,0 +1,32 @@
+[
+  {
+    "slug": "hill-country-air-duct-and-chimney-sweeps-spring-branch",
+    "name": "Hill Country Air Duct And Chimney Sweeps",
+    "city": "spring-branch",
+    "state": "TX",
+    "address": "545 High Dr, Spring Branch, TX 78070",
+    "lat": 29.890187,
+    "lng": -98.4264344,
+    "phone": "(888) 793-3789",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "CSIA-certified chimney sweeps and inspections along with air duct cleaning.",
+    "certifications": [],
+    "services": [
+      "chimney sweeps",
+      "inspections"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:44:03",
+    "sentiment": null
+  }
+]

@@ -1,0 +1,111 @@
+[
+  {
+    "slug": "chim-chimney-cleaning-inspection-repair-virginia-beach",
+    "name": "Chim Chimney Cleaning, Inspection & Repair",
+    "city": "Virginia Beach",
+    "state": "VA",
+    "address": "1349 Kempsville Rd., Unit 204, Virginia Beach, VA 23464",
+    "lat": 36.8496579,
+    "lng": -75.9760751,
+    "phone": "757-248-2126",
+    "website": "https://chimchimneychimneycleaning.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 5.0,
+    "review_count": 0,
+    "description": "5-star chimney cleaning, inspection, and repair services serving Hampton Roads and greater Richmond, Virginia. Certified technicians with F.I.R.E. program completion.",
+    "certifications": [],
+    "services": [
+      "chimney inspections starting at $99",
+      "chimney sweeps starting at $199",
+      "chimney repairs"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:45:09",
+    "sentiment": {
+      "label": "positive",
+      "score": 1.0,
+      "keywords": [
+        "chimney inspections starting at $99",
+        "chimney sweeps starting at $199",
+        "chimney repairs"
+      ],
+      "highlights": [
+        {
+          "text": "5-star chimney cleaning company",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "5-star chimney cleaning, inspection, and repair services serving Hampton Roads and greater Richmond, Virginia. Certified technicians with F.I.R.E. program completion."
+    }
+  },
+  {
+    "slug": "potomac-chimney-masonry-services-virginia-beach",
+    "name": "Potomac Chimney & Masonry Services",
+    "city": "Virginia Beach",
+    "state": "VA",
+    "address": "",
+    "lat": 36.8496579,
+    "lng": -75.9760751,
+    "phone": "",
+    "website": "https://potomacservices.net",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Veteran-owned chimney and masonry company with 20+ years serving Virginia. Specializes in sweeps, inspections, repairs for home safety.",
+    "certifications": [],
+    "services": [
+      "chimney inspections",
+      "chimney sweeps",
+      "masonry repairs",
+      "chimney liner repairs"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:45:09",
+    "sentiment": null
+  },
+  {
+    "slug": "tidewater-chimney-sweeps-virginia-beach",
+    "name": "Tidewater Chimney Sweeps",
+    "city": "Virginia Beach",
+    "state": "VA",
+    "address": "",
+    "lat": 36.8496579,
+    "lng": -75.9760751,
+    "phone": "1420413651",
+    "website": "http://www.tidewaterchimney.com",
+    "email": "tidewaterchimney@gmail.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Locally owned chimney cleaning and inspection services for Hampton Roads including Virginia Beach, Chesapeake, Norfolk, Portsmouth, Newport News, Hampton, Suffolk.",
+    "certifications": [],
+    "services": [
+      "chimney cleaning",
+      "chimney inspections",
+      "dryer vent inspections"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:45:09",
+    "sentiment": null
+  }
+]

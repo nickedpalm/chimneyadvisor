@@ -1,0 +1,33 @@
+[
+  {
+    "slug": "chimneyz-llc-renton",
+    "name": "Chimneyz LLC",
+    "city": "renton",
+    "state": "WA",
+    "address": "2715 Sunset Lane Northeast, Renton, WA 98056",
+    "lat": 47.500223,
+    "lng": -122.1816464,
+    "phone": "Not provided",
+    "website": "Not provided",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Top-tier residential and commercial chimney services prioritizing safety and reliability",
+    "certifications": [],
+    "services": [
+      "chimney inspection",
+      "chimney sweep",
+      "chimney repair"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:47:04",
+    "sentiment": null
+  }
+]

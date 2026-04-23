@@ -1,0 +1,35 @@
+[
+  {
+    "slug": "everett-fireplace-chimney-service-everett",
+    "name": "Everett Fireplace & Chimney Service",
+    "city": "everett",
+    "state": "WA",
+    "address": "Not provided",
+    "lat": 47.9793437,
+    "lng": -122.2127011,
+    "phone": "Not provided",
+    "website": "https://www.chimneyfireplaceeverett.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Fully licensed and insured chimney and fireplace repair and installation company offering 24/7 services",
+    "certifications": [],
+    "services": [
+      "chimney inspection",
+      "chimney sweep",
+      "chimney maintenance",
+      "fireplace repair",
+      "fireplace installation"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:47:04",
+    "sentiment": null
+  }
+]

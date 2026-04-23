@@ -1,0 +1,33 @@
+[
+  {
+    "slug": "masons-chimney-service-certified-air-duct-cleaning-inc-mickleton",
+    "name": "Mason's Chimney Service & Certified Air Duct Cleaning, Inc.",
+    "city": "mickleton",
+    "state": "NJ",
+    "address": "752 Swedesboro Ave, Mickleton, NJ 08056-1378",
+    "lat": 39.791971,
+    "lng": -75.244914,
+    "phone": "",
+    "website": "https://www.masonschimneyservice.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Family-owned chimney services since 1955, serving Southern New Jersey including Gloucester, Camden, Burlington, Salem counties.",
+    "certifications": [],
+    "services": [
+      "chimney repair",
+      "chimney cleaning",
+      "fireplace repair"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:44:45",
+    "sentiment": null
+  }
+]

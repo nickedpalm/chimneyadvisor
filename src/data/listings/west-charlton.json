@@ -1,0 +1,65 @@
+[
+  {
+    "slug": "chimney-doctors-west-charlton",
+    "name": "Chimney Doctors",
+    "city": "west-charlton",
+    "state": "NY",
+    "address": "Not provided",
+    "lat": 42.9592419,
+    "lng": -74.0270714,
+    "phone": "Not provided",
+    "website": "https://www.chimneydoctorsny.net",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Certified NYS Chimney Sweep with over 20 years of experience serving Saratoga, Washington and Warren Counties, fully insured and member of NYS, National Chimney Sweep Guild, and CSIA Certified",
+    "certifications": [],
+    "services": [
+      "chimney inspections",
+      "chimney cleaning",
+      "chimney caps",
+      "chimney relining",
+      "chimney repair"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:43:54",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.98,
+      "keywords": [
+        "excellent customer service",
+        "knowledgeable",
+        "professional",
+        "reliable",
+        "thorough",
+        "friendly"
+      ],
+      "highlights": [
+        {
+          "text": "Tom went above and beyond and shared his expertise to help me better understand the problem",
+          "sentiment": "positive"
+        },
+        {
+          "text": "One of the best experiences to date",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Been using for 3 years now. Owner Tom is a fireman, who would you trust more?",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Highly recommended",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Chimney Doctors has an exceptionally positive reputation with consistently praised customer service, expert knowledge, professionalism, and reliable workmanship across all reviews."
+    }
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "slug": "dmj-chimney-sweeps-belford",
+    "name": "DMJ Chimney Sweeps",
+    "city": "belford",
+    "state": "NJ",
+    "address": "133 8th Street, Belford, NJ 07718",
+    "lat": 40.4200578,
+    "lng": -74.080273,
+    "phone": "(732) 495-7742",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Chimney repair, cleaning, and gutters.",
+    "certifications": [],
+    "services": [
+      "chimney repair",
+      "chimney cleaning"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:44:45",
+    "sentiment": null
+  }
+]

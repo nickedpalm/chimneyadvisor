@@ -1,0 +1,319 @@
+[
+  {
+    "slug": "allegiance-chimney-solutions-nashville",
+    "name": "Allegiance Chimney Solutions",
+    "city": "Nashville",
+    "state": "TN",
+    "address": "",
+    "lat": 36.1622767,
+    "lng": -86.7742984,
+    "phone": "1774476990",
+    "website": "https://allegiancechimneysolutions.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "Woman-owned CSIA-certified company with 13+ years experience offering chimney inspections, cleaning, repairs in Nashville and Murfreesboro.",
+    "certifications": [],
+    "services": [
+      "chimney inspections",
+      "cleaning",
+      "repairs"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:45:17",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.98,
+      "keywords": [
+        "professional",
+        "courteous",
+        "excellent work",
+        "friendly",
+        "highly recommend",
+        "affordable"
+      ],
+      "highlights": [
+        {
+          "text": "Professional, courteous, affordable and they do Great work!",
+          "sentiment": "positive"
+        },
+        {
+          "text": "The results were stunning and worth every penny. Added way more value to my home.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "I could not be more happy with their service.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Very friendly and competent. I wouldn't hesitate recommending these guys.",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Allegiance Chimney Solutions has an exceptionally positive reputation with unanimous praise for professionalism, quality workmanship, friendly service, and competitive pricing across multiple service locations."
+    }
+  },
+  {
+    "slug": "ashbusters-chimney-service-nashville",
+    "name": "Ashbusters Chimney Service",
+    "city": "Nashville",
+    "state": "TN",
+    "address": "",
+    "lat": 36.1622767,
+    "lng": -86.7742984,
+    "phone": "",
+    "website": "https://ashbusters.net",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "CSIA-certified professionals with over 30 years experience providing chimney sweeping, inspections with detailed photo reports, repairs, and masonry services.",
+    "certifications": [],
+    "services": [
+      "chimney inspections",
+      "sweeping",
+      "repairs",
+      "masonry"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:45:17",
+    "sentiment": null
+  },
+  {
+    "slug": "chim-chimney-inc-nashville",
+    "name": "Chim-Chimney Inc.",
+    "city": "Nashville",
+    "state": "TN",
+    "address": "",
+    "lat": 36.1622767,
+    "lng": -86.7742984,
+    "phone": "1775621073",
+    "website": "https://chim-chimneyinc.com",
+    "email": "customerservice@chim-chimneyinc.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "Certified technicians providing chimney inspections, sweeps, repairs, and fireplace services in Nashville and surrounding areas for over 20 years.",
+    "certifications": [],
+    "services": [
+      "chimney inspections",
+      "sweeps",
+      "repairs",
+      "crown repair"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:45:17",
+    "sentiment": null
+  },
+  {
+    "slug": "chimney-sweeps-west-nashville",
+    "name": "Chimney Sweeps West",
+    "city": "Nashville",
+    "state": "TN",
+    "address": "",
+    "lat": 36.1622767,
+    "lng": -86.7742984,
+    "phone": "865-588-1482",
+    "website": "https://chimneysweepswest.net",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "Since 1978, specializing in chimney cleaning, inspections, repairs, installation, relining, and additional home improvement services in Knoxville, TN.",
+    "certifications": [],
+    "services": [
+      "chimney inspections",
+      "cleaning",
+      "repairs",
+      "installation"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:45:17",
+    "sentiment": null
+  },
+  {
+    "slug": "columbia-chimney-services-nashville",
+    "name": "Columbia Chimney Services",
+    "city": "Nashville",
+    "state": "MD",
+    "address": "",
+    "lat": 38.9806262,
+    "lng": -76.8840654,
+    "phone": "1718718139",
+    "website": "https://columbiachimney.com",
+    "email": "info@columbiachimney.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Chimney cleaning, repair, and inspection services in Columbia, MD.",
+    "certifications": [],
+    "services": [
+      "cleaning",
+      "inspections",
+      "repairs"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:45:23",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.98,
+      "keywords": [
+        "professional",
+        "punctual",
+        "excellent job",
+        "clean",
+        "responsive",
+        "knowledgeable"
+      ],
+      "highlights": [
+        {
+          "text": "From scheduling to service, a professional experience I would gladly repeat.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Extraordinary care they took in making sure the inside of the house was clean.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Priced well, On time. Easy to do business with.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Rob Waid did an excellent job of answering my 1001 questions and explaining exactly what they were seeing.",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Columbia Chimney Services has an exceptionally strong reputation with consistently positive reviews highlighting professional service, punctuality, cleanliness, expert communication, and fair pricing."
+    }
+  },
+  {
+    "slug": "ignite-sweeps-nashville",
+    "name": "Ignite Sweeps",
+    "city": "Nashville",
+    "state": "TN",
+    "address": "",
+    "lat": 36.1622767,
+    "lng": -86.7742984,
+    "phone": "865-659-8312",
+    "website": "https://ignitesweeps.com",
+    "email": "Matt@ignitesweeps.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "NFI-certified experts offering Level 1, 2, & 3 chimney inspections with video scan and digital reports, serving East Tennessee.",
+    "certifications": [],
+    "services": [
+      "chimney inspections",
+      "sweeps",
+      "repairs"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:45:17",
+    "sentiment": {
+      "label": "mixed",
+      "score": 0.5,
+      "keywords": [],
+      "highlights": [],
+      "summary": "Unable to analyze sentiment - no actual customer reviews were provided, only a page header placeholder."
+    }
+  },
+  {
+    "slug": "sweeps-ladders-chimney-service-nashville",
+    "name": "Sweeps & Ladders Chimney Service",
+    "city": "Nashville",
+    "state": "TN",
+    "address": "",
+    "lat": 36.1622767,
+    "lng": -86.7742984,
+    "phone": "",
+    "website": "https://www.sweepsandladders.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "CSIA-certified chimney sweep and dryer vent service serving Franklin, Brentwood, Nashville, and Middle TN.",
+    "certifications": [],
+    "services": [
+      "chimney inspections",
+      "sweeps",
+      "dryer vent cleaning"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:45:17",
+    "sentiment": null
+  },
+  {
+    "slug": "tn-chimney-nashville",
+    "name": "TN Chimney",
+    "city": "Nashville",
+    "state": "TN",
+    "address": "",
+    "lat": 36.1622767,
+    "lng": -86.7742984,
+    "phone": "865-345-2797",
+    "website": "https://tnchimney.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "CSIA-certified chimney sweeps providing inspections, consultations, and services in Knox, Blount, Loudon, and Jefferson Counties, TN.",
+    "certifications": [],
+    "services": [
+      "chimney inspections",
+      "sweeps",
+      "consultations"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:45:17",
+    "sentiment": null
+  }
+]

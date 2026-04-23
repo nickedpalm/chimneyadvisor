@@ -1,0 +1,31 @@
+[
+  {
+    "slug": "hi-tech-home-services-el-paso",
+    "name": "Hi-Tech Home Services",
+    "city": "El Paso",
+    "state": "TX",
+    "address": "9910 Dyer Street, El Paso, TX 79924",
+    "lat": 31.8966423,
+    "lng": -106.4102344,
+    "phone": "(915) 317-0525",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "CSIA-certified chimney inspection and related services.",
+    "certifications": [],
+    "services": [
+      "chimney inspections"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:44:03",
+    "sentiment": null
+  }
+]

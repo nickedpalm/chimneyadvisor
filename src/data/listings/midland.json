@@ -1,0 +1,33 @@
+[
+  {
+    "slug": "the-chimney-doctor-midland",
+    "name": "The Chimney Doctor",
+    "city": "midland",
+    "state": "MI",
+    "address": "",
+    "lat": 43.6155825,
+    "lng": -84.2472117,
+    "phone": "2545352419",
+    "website": "https://www.thechimneydoc.com",
+    "email": "605a7baede844d278b89dc95ae0a9123@sentry-next.wixpress.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "Provides chimney sweeping, inspections, rain caps, waterproofing, damper and fireplace services in the greater Midland area.",
+    "certifications": [],
+    "services": [
+      "chimney sweeping",
+      "inspections",
+      "waterproofing"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:47:30",
+    "sentiment": null
+  }
+]

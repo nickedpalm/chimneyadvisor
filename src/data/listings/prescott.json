@@ -1,0 +1,31 @@
+[
+  {
+    "slug": "prescott-home-safety-prescott",
+    "name": "Prescott Home Safety",
+    "city": "prescott",
+    "state": "AZ",
+    "address": "408 Valley Place, Prescott, AZ 86301",
+    "lat": 34.5845051,
+    "lng": -112.46972,
+    "phone": "(928) 771-6034",
+    "website": "Not provided",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "CSIA-Certified chimney inspection service in Prescott area.",
+    "certifications": [],
+    "services": [
+      "chimney inspection"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:46:21",
+    "sentiment": null
+  }
+]

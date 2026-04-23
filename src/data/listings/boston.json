@@ -1,0 +1,189 @@
+[
+  {
+    "slug": "best-chimney-boston",
+    "name": "Best Chimney",
+    "city": "Boston",
+    "state": "MA",
+    "address": "",
+    "lat": 42.3588336,
+    "lng": -71.0578303,
+    "phone": "1774705723",
+    "website": "https://bestchimney.com",
+    "email": "office@bestchimney.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Family-owned since 1989, provides chimney sweeping, inspections, flue relining, masonry, installations, and restorations for residential and commercial properties in the Boston area.",
+    "certifications": [],
+    "services": [
+      "chimney inspections",
+      "chimney sweeping",
+      "flue relining",
+      "chimney masonry"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:44:52",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.98,
+      "keywords": [
+        "professional",
+        "courteous",
+        "reliable",
+        "quality workmanship",
+        "great communication",
+        "clean and organized"
+      ],
+      "highlights": [
+        {
+          "text": "would not go with any other company... second to none in the Boston area",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Mason's professionalism, leadership, critical thinking skills, positive/can-do attitude",
+          "sentiment": "positive"
+        },
+        {
+          "text": "team went about it with good humor and dedication - totally impressive",
+          "sentiment": "positive"
+        },
+        {
+          "text": "They will not disappoint",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Best Chimney has an exceptional reputation with overwhelmingly positive reviews praising their professionalism, courteous staff, quality workmanship, and reliable service across multiple years of customer relationships."
+    }
+  },
+  {
+    "slug": "billy-sweet-chimney-sweep-boston",
+    "name": "Billy Sweet Chimney Sweep",
+    "city": "Boston",
+    "state": "MA",
+    "address": "",
+    "lat": 42.3588336,
+    "lng": -71.0578303,
+    "phone": "",
+    "website": "https://billysweetchimneysweep.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "CSIA-certified chimney sweeps providing professional inspections near Boston, MA, using video equipment and proper tools.",
+    "certifications": [],
+    "services": [
+      "chimney inspections",
+      "chimney sweeping"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:44:52",
+    "sentiment": null
+  },
+  {
+    "slug": "master-chimney-sweepers-boston",
+    "name": "Master Chimney Sweepers",
+    "city": "Boston",
+    "state": "MA",
+    "address": "",
+    "lat": 42.3588336,
+    "lng": -71.0578303,
+    "phone": "800-696-2446",
+    "website": "https://www.masterchimneysweepers.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Provides chimney cleaning, inspection, and installation services across Eastern and Central Massachusetts.",
+    "certifications": [],
+    "services": [
+      "chimney inspections",
+      "chimney cleaning",
+      "installations"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:44:52",
+    "sentiment": null
+  },
+  {
+    "slug": "superior-chimney-sweep-co-boston",
+    "name": "Superior Chimney Sweep Co.",
+    "city": "Boston",
+    "state": "MA",
+    "address": "",
+    "lat": 42.3588336,
+    "lng": -71.0578303,
+    "phone": "",
+    "website": "https://www.superiorchimneysweep.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Locally owned since 1996 by Master Sweep Robert LeBlanc, serving Western Massachusetts with cleaning, inspections, relining, caps, and waterproofing.",
+    "certifications": [],
+    "services": [
+      "chimney inspections",
+      "chimney cleaning",
+      "relining",
+      "caps",
+      "waterproofing"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:44:52",
+    "sentiment": null
+  },
+  {
+    "slug": "ultimate-chimney-sweep-boston",
+    "name": "Ultimate Chimney Sweep",
+    "city": "Boston",
+    "state": "MA",
+    "address": "",
+    "lat": 42.3588336,
+    "lng": -71.0578303,
+    "phone": "",
+    "website": "https://www.ultimatechimneysweep.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Family-owned since 1993, offering chimney cleaning and repairs with free estimates in Eastern Massachusetts, Rhode Island, and Southern New Hampshire.",
+    "certifications": [],
+    "services": [
+      "chimney inspections",
+      "chimney cleaning",
+      "chimney repairs"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:44:52",
+    "sentiment": null
+  }
+]

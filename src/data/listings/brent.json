@@ -1,0 +1,31 @@
+[
+  {
+    "slug": "fireplace-chimney-services-brent",
+    "name": "Fireplace & Chimney Services",
+    "city": "brent",
+    "state": "FL",
+    "address": "",
+    "lat": 30.4718465,
+    "lng": -87.2469374,
+    "phone": "(813) 722-0267",
+    "website": "https://www.chimneyfireplacebrent.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "Offers top-notch chimney inspection services in Brent, FL.",
+    "certifications": [],
+    "services": [
+      "chimney inspections"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:44:09",
+    "sentiment": null
+  }
+]

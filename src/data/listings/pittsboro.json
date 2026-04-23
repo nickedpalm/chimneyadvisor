@@ -1,0 +1,31 @@
+[
+  {
+    "slug": "chimneys-plus-llc-pittsboro",
+    "name": "Chimneys Plus, LLC",
+    "city": "pittsboro",
+    "state": "NC",
+    "address": "65 Moncure-Pittsboro Rd., Pittsboro, NC 27330",
+    "lat": 35.7058093,
+    "lng": -79.1777531,
+    "phone": "(336) 582-0132",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "CSIA-certified chimney services including inspections.",
+    "certifications": [],
+    "services": [
+      "chimney inspections"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:45:01",
+    "sentiment": null
+  }
+]

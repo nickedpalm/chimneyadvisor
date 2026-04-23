@@ -1,0 +1,32 @@
+[
+  {
+    "slug": "seaside-sweep-wilmington",
+    "name": "Seaside Sweep",
+    "city": "Wilmington",
+    "state": "NC",
+    "address": "",
+    "lat": 34.2352853,
+    "lng": -77.9487284,
+    "phone": "",
+    "website": "https://seasidesweep.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "CSIA Certified chimney inspections and sweeps for wood- and gas-burning chimneys using state-of-the-art equipment in Wilmington and Hampstead.",
+    "certifications": [],
+    "services": [
+      "chimney inspections",
+      "chimney sweeps"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:45:01",
+    "sentiment": null
+  }
+]

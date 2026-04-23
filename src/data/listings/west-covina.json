@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "california-chimney-sweep-west-covina",
+    "name": "California Chimney Sweep",
+    "city": "west-covina",
+    "state": "CA",
+    "address": "",
+    "lat": 34.0686208,
+    "lng": -117.9389526,
+    "phone": "626-962-8266",
+    "website": "https://casweep.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Family-owned since 1984, provides chimney sweeping, cleaning, inspecting, and repairs for residential and commercial properties in the San Gabriel Valley.",
+    "certifications": [],
+    "services": [
+      "chimney inspections",
+      "sweeping",
+      "cleaning",
+      "repairs"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:43:37",
+    "sentiment": null
+  }
+]

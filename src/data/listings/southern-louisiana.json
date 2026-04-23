@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "a-step-in-time-chimney-sweeps-southern-louisiana",
+    "name": "A Step in Time Chimney Sweeps",
+    "city": "southern-louisiana",
+    "state": "LA",
+    "address": "",
+    "lat": 32.5483071,
+    "lng": -93.7088113,
+    "phone": "(225) 244-6639",
+    "website": "https://chimneysweep.com/chimney-service-souther-louisiana/",
+    "email": "ray@chimneysweep.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Professional chimney sweep services including inspection, cleaning, repairs, and liner installation for homeowners in Southern Louisiana. 25 years of experience.",
+    "certifications": [],
+    "services": [
+      "chimney inspection",
+      "chimney cleaning",
+      "chimney repair",
+      "chimney liner installation"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:47:54",
+    "sentiment": null
+  }
+]

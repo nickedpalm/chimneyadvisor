@@ -1,0 +1,90 @@
+[
+  {
+    "slug": "jw-home-inspections-detroit",
+    "name": "JW Home Inspections",
+    "city": "Detroit",
+    "state": "MI",
+    "address": "",
+    "lat": 42.3315509,
+    "lng": -83.0466403,
+    "phone": "2657244263",
+    "website": "https://jwinspectionservice.com/chimney-inspections/",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "Home inspection service including chimney inspections across lower West, Central, and Eastern Michigan including Grand Rapids, Lansing, Kalamazoo, Detroit.",
+    "certifications": [],
+    "services": [
+      "chimney inspections",
+      "home inspections"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:47:30",
+    "sentiment": null
+  },
+  {
+    "slug": "kent-chimney-inc-detroit",
+    "name": "Kent Chimney Inc.",
+    "city": "Detroit",
+    "state": "MI",
+    "address": "",
+    "lat": 42.3315509,
+    "lng": -83.0466403,
+    "phone": "1616949772",
+    "website": "https://www.westmichiganchimneyrepair.com",
+    "email": "info@kentchimney.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "Family-owned chimney service since 1951, providing inspections, cleaning, sweeps, repairs, and maintenance across West Michigan.",
+    "certifications": [],
+    "services": [
+      "chimney inspection",
+      "cleaning",
+      "repair",
+      "sweep"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:47:30",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.98,
+      "keywords": [
+        "exceptional job",
+        "polite workers",
+        "fast service",
+        "professional",
+        "reliable",
+        "peace of mind"
+      ],
+      "highlights": [
+        {
+          "text": "The workers are very polite and the job was done fast. I'd recommend them to anyone.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Kent Chimney's work gives me peace of mind that the job is done right.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Patient in explaining their inspection process and findings.",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Kent Chimney Inc. has overwhelmingly positive sentiment with customers consistently praising their professionalism, courteous staff, quality workmanship, and efficient service."
+    }
+  }
+]

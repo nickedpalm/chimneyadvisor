@@ -1,0 +1,58 @@
+[
+  {
+    "slug": "ky-chimney-guy-kentucky",
+    "name": "KY Chimney Guy",
+    "city": "kentucky",
+    "state": "KY",
+    "address": "Not provided",
+    "lat": 38.0266291,
+    "lng": -84.5047222,
+    "phone": "Not provided",
+    "website": "https://kychimneyguy.com",
+    "email": "brian@cincinnatichimney.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Certified, reliable chimney technicians offering comprehensive services with advanced equipment and techniques.",
+    "certifications": [],
+    "services": [
+      "chimney cleaning",
+      "inspection",
+      "repair",
+      "installation"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:48:45",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.75,
+      "keywords": [
+        "chimney cleaning",
+        "inspection",
+        "repair",
+        "installation"
+      ],
+      "highlights": [
+        {
+          "text": "Certified technicians",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Extensive experience",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Advanced equipment and techniques",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Certified, reliable chimney technicians offering comprehensive services with advanced equipment and techniques."
+    }
+  }
+]

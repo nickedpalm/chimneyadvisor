@@ -1,0 +1,31 @@
+[
+  {
+    "slug": "chimney-specialists-inc-southwest-wisconsin",
+    "name": "Chimney Specialists Inc.",
+    "city": "southwest-wisconsin",
+    "state": "WI",
+    "address": "Not provided",
+    "lat": 42.6344505,
+    "lng": -87.9217884,
+    "phone": "(608) 929-4887",
+    "website": "https://www.chimneyspecialistsinc.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Chimney inspection services throughout Southwest Wisconsin, Northwest Illinois, and Northeast Iowa. Specializes in detecting chimney problems early to avoid additional damage and higher repair costs.",
+    "certifications": [],
+    "services": [
+      "chimney inspections"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:47:40",
+    "sentiment": null
+  }
+]

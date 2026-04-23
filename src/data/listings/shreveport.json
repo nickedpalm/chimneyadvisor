@@ -1,0 +1,33 @@
+[
+  {
+    "slug": "louisiana-chimney-services-shreveport",
+    "name": "Louisiana Chimney Services",
+    "city": "shreveport",
+    "state": "LA",
+    "address": "169 Patton Ave, Shreveport, LA 71105",
+    "lat": 32.4686806,
+    "lng": -93.7136989,
+    "phone": "(318) 510-3541",
+    "website": "https://www.louisianachimney.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Chimney sweep, inspection, maintenance, and repair services for fireplaces and chimneys. Established in 2017 with commitment to customer satisfaction.",
+    "certifications": [],
+    "services": [
+      "chimney inspection",
+      "chimney sweep",
+      "fireplace repair"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:47:54",
+    "sentiment": null
+  }
+]

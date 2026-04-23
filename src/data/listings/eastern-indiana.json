@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "chimney-pro-eastern-indiana",
+    "name": "Chimney Pro",
+    "city": "eastern-indiana",
+    "state": "IN",
+    "address": "",
+    "lat": 40.2234673,
+    "lng": -85.4252665,
+    "phone": "1050984750",
+    "website": "https://chimneyproindiana.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Professional chimney services in Eastern Indiana and Western Ohio, including installation, repair, cleaning, maintenance, 18-point inspections, leak repairs, cap replacements, and masonry work.",
+    "certifications": [],
+    "services": [
+      "chimney repair",
+      "chimney sweep",
+      "chimney inspection",
+      "masonry repair"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:47:23",
+    "sentiment": null
+  }
+]

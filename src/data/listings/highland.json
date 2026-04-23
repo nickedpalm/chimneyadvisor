@@ -1,0 +1,33 @@
+[
+  {
+    "slug": "clean-sweep-chimney-company-llc-highland",
+    "name": "Clean Sweep Chimney Company LLC",
+    "city": "highland",
+    "state": "MI",
+    "address": "",
+    "lat": 44.1455678,
+    "lng": -85.2664329,
+    "phone": "",
+    "website": "https://cleansweepchimneyco.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "Owner-operated company offering chimney sweeping, inspections, HeatShield, chase covers, caps, dampers, and minor exterior repairs.",
+    "certifications": [],
+    "services": [
+      "chimney sweeping",
+      "inspections",
+      "minor repairs"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:47:30",
+    "sentiment": null
+  }
+]

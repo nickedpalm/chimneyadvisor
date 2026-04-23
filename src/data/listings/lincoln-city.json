@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "soot-busters-lincoln-city",
+    "name": "Soot Busters",
+    "city": "lincoln-city",
+    "state": "OR",
+    "address": "",
+    "lat": 44.9617922,
+    "lng": -124.0159522,
+    "phone": "1751058752",
+    "website": "https://www.sootbusterspnw.com",
+    "email": "Chad@sootbusterspnw.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "Licensed, bonded, and insured chimney sweep offering cleaning, inspections, fireplace repairs, and stove installations along the Oregon Coast.",
+    "certifications": [],
+    "services": [
+      "chimney cleaning",
+      "chimney inspection",
+      "stove installation",
+      "fireplace repair"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:47:48",
+    "sentiment": null
+  }
+]

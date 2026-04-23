@@ -1,0 +1,95 @@
+[
+  {
+    "slug": "best-chimney-company-inc-taylor",
+    "name": "Best Chimney Company Inc.",
+    "city": "taylor",
+    "state": "MI",
+    "address": "",
+    "lat": 42.240872,
+    "lng": -83.2696509,
+    "phone": "313-292-7722",
+    "website": "https://www.bestchimneycompanyinc.net",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "Locally owned chimney service provider since 1963, offering chimney building, repair, flashing, sweep, cleaning, fireplace installation, masonry work in Wayne, Oakland, and Monroe Counties.",
+    "certifications": [],
+    "services": [
+      "chimney repair",
+      "sweep",
+      "cleaning",
+      "masonry"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:47:30",
+    "sentiment": null
+  },
+  {
+    "slug": "dr-sweep-taylor",
+    "name": "Dr. Sweep",
+    "city": "taylor",
+    "state": "MI",
+    "address": "",
+    "lat": 42.240872,
+    "lng": -83.2696509,
+    "phone": "1776863947",
+    "website": "https://www.drsweep.com/chimney-sweep-taylor-michigan/",
+    "email": "info@drsweep.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "Expert chimney sweep and repair service offering thorough cleanings, inspections, and maintenance in Taylor, MI.",
+    "certifications": [],
+    "services": [
+      "chimney sweep",
+      "inspections",
+      "repairs"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:47:30",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.98,
+      "keywords": [
+        "professional",
+        "knowledgeable",
+        "excellent customer service",
+        "thorough work",
+        "friendly staff",
+        "transparent pricing"
+      ],
+      "highlights": [
+        {
+          "text": "Every person that has come to estimate or work on my homes has been very knowledgeable, transparent, and friendly",
+          "sentiment": "positive"
+        },
+        {
+          "text": "He was extremely authentic and I did not feel as if I was being wamboozled at all",
+          "sentiment": "positive"
+        },
+        {
+          "text": "exceeded our expectations. Highly recommended Dr Sweep!!",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Dr Sweep was ONLY company to return call",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Dr. Sweep has an exceptionally strong reputation with overwhelmingly positive reviews praising professional technicians, responsive customer service, transparent communication, and high-quality workmanship across fireplace and chimney services."
+    }
+  }
+]

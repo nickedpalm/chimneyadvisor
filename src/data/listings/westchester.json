@@ -1,0 +1,59 @@
+[
+  {
+    "slug": "bens-chimney-services-of-westchester-westchester",
+    "name": "Ben's Chimney Services of Westchester",
+    "city": "westchester",
+    "state": "NY",
+    "address": "Not provided",
+    "lat": 41.1763139,
+    "lng": -73.7907554,
+    "phone": "Not provided",
+    "website": "https://benschimneyrepairservice.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Local experts in chimney repairs and maintenance serving Westchester County for over 20 years with commitment to safety, excellence, and customer satisfaction",
+    "certifications": [],
+    "services": [
+      "chimney inspection",
+      "chimney repair",
+      "chimney maintenance"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:43:54",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.95,
+      "keywords": [
+        "professional",
+        "expertise",
+        "reliable",
+        "budget-friendly",
+        "excellent service",
+        "trustworthy"
+      ],
+      "highlights": [
+        {
+          "text": "I feel much safer and have nothing but positive things to say about the company.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "The fact that they worked within my budget, was a HUGE plus!",
+          "sentiment": "positive"
+        },
+        {
+          "text": "From start to finish, the team exhibited professionalism, expertise, and genuine commitment to excellence.",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Ben's Chimney Services of Westchester has an overwhelmingly positive reputation with customers praising their professionalism, expertise, budget-conscious approach, and commitment to quality work."
+    }
+  }
+]

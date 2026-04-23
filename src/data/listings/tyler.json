@@ -1,0 +1,32 @@
+[
+  {
+    "slug": "one-stop-maintenance-repair-tyler",
+    "name": "One Stop Maintenance & Repair",
+    "city": "tyler",
+    "state": "TX",
+    "address": "453 Ambrose Avenue, Tyler, TX 75704",
+    "lat": 32.3512601,
+    "lng": -95.3010624,
+    "phone": "(903) 376-7802",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "CSIA-certified maintenance services including chimney inspections.",
+    "certifications": [],
+    "services": [
+      "chimney inspections",
+      "maintenance"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:44:03",
+    "sentiment": null
+  }
+]

@@ -1,0 +1,33 @@
+[
+  {
+    "slug": "safe-chimney-beaverton",
+    "name": "Safe Chimney",
+    "city": "beaverton",
+    "state": "OR",
+    "address": "4145 SW Watson, Suite 350, Beaverton, OR 97005",
+    "lat": 45.4871723,
+    "lng": -122.80378,
+    "phone": "(971) 320-7335",
+    "website": "https://www.safe-chimney.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "Chimney services with locations in Portland and Beaverton, OR.",
+    "certifications": [],
+    "services": [
+      "chimney sweep",
+      "chimney repair",
+      "chimney inspection"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:47:48",
+    "sentiment": null
+  }
+]

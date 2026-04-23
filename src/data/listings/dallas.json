@@ -1,0 +1,156 @@
+[
+  {
+    "slug": "alc-chimney-service-dallas",
+    "name": "ALC Chimney Service",
+    "city": "Dallas",
+    "state": "TX",
+    "address": "",
+    "lat": 32.7762719,
+    "lng": -96.7968559,
+    "phone": "1770891521",
+    "website": "https://alcchimneyservice.com",
+    "email": "info@alcchimneyservice.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Licensed and insured chimney specialists offering repairs, inspections, and emergency services in Dallas, Fort Worth, and surrounding areas.",
+    "certifications": [],
+    "services": [
+      "chimney repairs",
+      "inspections",
+      "emergency services"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:44:03",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.98,
+      "keywords": [
+        "professional",
+        "honest",
+        "on-time",
+        "knowledgeable",
+        "excellent service",
+        "trustworthy"
+      ],
+      "highlights": [
+        {
+          "text": "AJ was honest, explained what the issues were, all the pros and cons, and charged an honest price.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "They confirmed I didn't need work done, the first company said I needed. Fast, professional and honest.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "AJ came and completely fixed everything PLUS MADE IT BEAUTIFUL!",
+          "sentiment": "positive"
+        },
+        {
+          "text": "ALC has a new customer for life!",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "ALC Chimney Service has an outstanding reputation with consistently excellent reviews praising their professionalism, honesty, thorough work, and fair pricing."
+    }
+  },
+  {
+    "slug": "hbr-hearth-and-chimney-dallas",
+    "name": "HBR Hearth and Chimney",
+    "city": "Dallas",
+    "state": "TX",
+    "address": "9719 Trevor Ln, Dallas, TX 75243",
+    "lat": 32.7762719,
+    "lng": -96.7968559,
+    "phone": "(214) 295-8194",
+    "website": "https://thechimneyrescue.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Provides professional chimney inspections, cleaning, and repairs with certified specialists in Dallas-Fort Worth area.",
+    "certifications": [],
+    "services": [
+      "chimney inspections",
+      "cleaning",
+      "repairs"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:44:03",
+    "sentiment": null
+  },
+  {
+    "slug": "the-chimney-sweep-dallas",
+    "name": "The Chimney Sweep",
+    "city": "Dallas",
+    "state": "TX",
+    "address": "",
+    "lat": 32.7762719,
+    "lng": -96.7968559,
+    "phone": "1052071649",
+    "website": "https://thechimneysweep.com",
+    "email": "cleanit@thechimneysweep.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Family-run business offering chimney inspections, cleaning, repairs, and installations in DFW metroplex for over 45 years.",
+    "certifications": [],
+    "services": [
+      "chimney inspections",
+      "cleaning",
+      "repairs",
+      "installations"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:44:03",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.95,
+      "keywords": [
+        "professional",
+        "thorough",
+        "timely",
+        "friendly",
+        "responsive",
+        "knowledgeable"
+      ],
+      "highlights": [
+        {
+          "text": "Adrian Brooker was timely, thorough, and patient in assessing and explaining the problem",
+          "sentiment": "positive"
+        },
+        {
+          "text": "I had a great experience with the chimney sweep",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Outstanding service, once again! Josh was the ultimate professional.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Professional, on time, knowledgeable, thorough, friendly, respectful",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "The Chimney Sweep has an excellent reputation with consistently positive reviews praising professional, thorough service, responsive communication, and skilled technicians."
+    }
+  }
+]

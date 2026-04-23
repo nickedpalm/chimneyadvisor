@@ -1,0 +1,33 @@
+[
+  {
+    "slug": "london-chimney-services-golden-valley",
+    "name": "London Chimney Services",
+    "city": "golden-valley",
+    "state": "MN",
+    "address": "",
+    "lat": 44.9861176,
+    "lng": -93.3784618,
+    "phone": "",
+    "website": "https://www.londonchimneyservices.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "CSIA-certified chimney experts offering repairs, cleaning, and inspections with over 45 years of experience in Minneapolis area.",
+    "certifications": [],
+    "services": [
+      "chimney repairs",
+      "chimney cleaning",
+      "chimney inspections"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:47:12",
+    "sentiment": null
+  }
+]

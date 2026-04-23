@@ -1,0 +1,31 @@
+[
+  {
+    "slug": "richard-garay-san-antonio",
+    "name": "Richard Garay",
+    "city": "San Antonio",
+    "state": "TX",
+    "address": "6931 Sunset Village Drive, San Antonio, TX 78249",
+    "lat": 29.5531088,
+    "lng": -98.62683,
+    "phone": "(254) 289-8775",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "CSIA-certified independent chimney inspector.",
+    "certifications": [],
+    "services": [
+      "chimney inspections"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:44:03",
+    "sentiment": null
+  }
+]

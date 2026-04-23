@@ -1,0 +1,175 @@
+[
+  {
+    "slug": "chimney-concepts-milwaukee",
+    "name": "Chimney Concepts",
+    "city": "Milwaukee",
+    "state": "WI",
+    "address": "Not provided",
+    "lat": 43.0386475,
+    "lng": -87.9090751,
+    "phone": "Not provided",
+    "website": "https://www.chimneyconcepts.com",
+    "email": "your@email.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Expert chimney inspection services with certified technicians offering all three levels of chimney inspections. Serves Port Washington and Southeastern Wisconsin with chimney cleaning, repair, and fireplace installation.",
+    "certifications": [],
+    "services": [
+      "chimney inspections",
+      "chimney cleaning",
+      "chimney repair",
+      "fireplace installation"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:47:40",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.98,
+      "keywords": [
+        "professional",
+        "thorough",
+        "expertise",
+        "personable",
+        "efficient",
+        "reliable"
+      ],
+      "highlights": [
+        {
+          "text": "They not only found things the inspector pointed out but a few other things and explained why we should change it.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Went far above and beyond when they discovered an urgent issue.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Done 1 day less than initially estimated. Post clean-up, you couldn't even tell they were here.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "We are grateful for their expertise & professionalism.",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Chimney Concepts has exceptionally strong sentiment with unanimous positive reviews praising their professionalism, thorough inspections, expert knowledge, and efficient service delivery."
+    }
+  },
+  {
+    "slug": "hansen-sons-chimney-fireplace-milwaukee",
+    "name": "Hansen & Sons Chimney & Fireplace",
+    "city": "Milwaukee",
+    "state": "WI",
+    "address": "Not provided",
+    "lat": 43.0386475,
+    "lng": -87.9090751,
+    "phone": "(608) 466-4185",
+    "website": "https://www.hansenandsons.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Full-service chimney company serving the Madison area for over 72 years. Offers chimney cleaning, inspections, intensive rebuilds, repairs, and fireplace maintenance.",
+    "certifications": [],
+    "services": [
+      "chimney inspections",
+      "chimney cleaning",
+      "chimney repair",
+      "chimney rebuilds"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:47:40",
+    "sentiment": null
+  },
+  {
+    "slug": "oconee-chimney-milwaukee",
+    "name": "Oconee Chimney",
+    "city": "Milwaukee",
+    "state": "GA",
+    "address": "",
+    "lat": 41.8995415,
+    "lng": -87.6605904,
+    "phone": "",
+    "website": "https://www.oconeechimney.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Full-service chimney company providing inspections, cleaning, repair, and restoration for communities east of Atlanta.",
+    "certifications": [],
+    "services": [
+      "chimney inspections",
+      "sweeping",
+      "repairs",
+      "restoration"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:44:38",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.75,
+      "keywords": [
+        "chimney inspections",
+        "sweeping",
+        "repairs",
+        "restoration"
+      ],
+      "highlights": [
+        {
+          "text": "Exceptional service by listening to customer needs",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Full-service chimney company providing inspections, cleaning, repair, and restoration for communities east of Atlanta."
+    }
+  },
+  {
+    "slug": "royal-chimney-service-milwaukee",
+    "name": "Royal Chimney Service",
+    "city": "Milwaukee",
+    "state": "WI",
+    "address": "Not provided",
+    "lat": 43.0386475,
+    "lng": -87.9090751,
+    "phone": "Not provided",
+    "website": "https://www.royalchimney.com",
+    "email": "office@royalchimney.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 53000,
+    "description": "Established in 1980, locally owned and operated. Over 42 years serving Southeastern Wisconsin with chimney cleaning and repair services. Eight chimney sweep technicians certified with the Chimney Safety Institute of America and four Certified Technicians with the National Fireplace Institute.",
+    "certifications": [],
+    "services": [
+      "chimney cleaning",
+      "chimney repair",
+      "chimney inspections"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:47:40",
+    "sentiment": null
+  }
+]

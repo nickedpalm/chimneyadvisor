@@ -1,0 +1,31 @@
+[
+  {
+    "slug": "great-scotts-residential-services-clayton",
+    "name": "Great Scott's Residential Services",
+    "city": "clayton",
+    "state": "NC",
+    "address": "100 Hickory St., Clayton, NC 27520",
+    "lat": 35.5888842,
+    "lng": -78.3709689,
+    "phone": "(919) 985-9609",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "CSIA-certified residential chimney inspection services.",
+    "certifications": [],
+    "services": [
+      "chimney inspections"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:45:01",
+    "sentiment": null
+  }
+]

@@ -1,0 +1,125 @@
+[
+  {
+    "slug": "chimney-cricket-las-vegas-las-vegas",
+    "name": "Chimney Cricket Las Vegas",
+    "city": "Las Vegas",
+    "state": "NV",
+    "address": "Not provided",
+    "lat": 36.1674263,
+    "lng": -115.1484131,
+    "phone": "Not provided",
+    "website": "https://chimneycricketlasvegas.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Premier chimney sweep and dryer vent cleaning company offering full range of chimney services",
+    "certifications": [],
+    "services": [
+      "chimney sweep",
+      "dryer vent cleaning",
+      "chimney services"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:48:35",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.92,
+      "keywords": [
+        "professional",
+        "thorough",
+        "friendly",
+        "efficient",
+        "quality work",
+        "helpful"
+      ],
+      "highlights": [
+        {
+          "text": "Sean did an excellent job with the inspection and cleaning of our fireplace! He was very friendly, professional, and thorough",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Very professional, no mess, a job well done.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Quick and easy! Very professional and helpful!",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Chimney Cricket Las Vegas maintains an excellent reputation with consistently positive reviews praising their professionalism, thoroughness, and customer service quality."
+    }
+  },
+  {
+    "slug": "johnson-chimney-sweep-las-vegas",
+    "name": "Johnson Chimney Sweep",
+    "city": "Las Vegas",
+    "state": "NV",
+    "address": "Not provided",
+    "lat": 36.1674263,
+    "lng": -115.1484131,
+    "phone": "Not provided",
+    "website": "https://www.johnson-chimneysweep.com/chimney-sweep-las-vegas-nv",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Professional chimney sweep, cleaning, inspection and repair services in Las Vegas and surrounding areas",
+    "certifications": [],
+    "services": [
+      "chimney sweep",
+      "chimney cleaning",
+      "Level 1 chimney inspection",
+      "chimney repair",
+      "fireplace repair"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:48:35",
+    "sentiment": null
+  },
+  {
+    "slug": "santas-little-helper-chimney-sweep-cleaning-repair-las-vegas",
+    "name": "Santa's Little Helper Chimney Sweep, Cleaning & Repair",
+    "city": "Las Vegas",
+    "state": "NV",
+    "address": "Not provided",
+    "lat": 36.1674263,
+    "lng": -115.1484131,
+    "phone": "Not provided",
+    "website": "https://lasvegaschimneycleaning.net",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Las Vegas area based chimney sweep company offering comprehensive chimney services",
+    "certifications": [],
+    "services": [
+      "chimney sweep",
+      "chimney inspection",
+      "chimney cleaning",
+      "chimney repair",
+      "dryer vent cleaning"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:48:35",
+    "sentiment": null
+  }
+]

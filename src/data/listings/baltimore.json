@@ -1,0 +1,221 @@
+[
+  {
+    "slug": "ace-of-diamonds-chimney-baltimore",
+    "name": "Ace of Diamonds Chimney",
+    "city": "Baltimore",
+    "state": "MD",
+    "address": "",
+    "lat": 39.2908816,
+    "lng": -76.610759,
+    "phone": "(410) 477-9144",
+    "website": "https://aceofdiamondschimneymd.com",
+    "email": "customerservice@aceofdiamondschimneymd.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Certified chimney sweeps, repairs, liners, inspections, and full fireplace installs across Central Maryland counties.",
+    "certifications": [],
+    "services": [
+      "chimney sweeps",
+      "inspections",
+      "repairs",
+      "liners",
+      "fireplace installs"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:45:23",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.98,
+      "keywords": [
+        "professional",
+        "polite",
+        "knowledgeable",
+        "excellent work",
+        "friendly",
+        "recommend"
+      ],
+      "highlights": [
+        {
+          "text": "Everyone we interacted with--from sales to the techs--was kind, communicative, and clearly took pride in their work.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Rob did a great job for us and was very polite and pleasant. Will definitely use their services again.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "The crew did a great job, and they were very careful about keeping the work area clean. Very professional and friendly.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Excellent work and I absolutely love my fireplace.",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Ace of Diamonds Chimney has an overwhelmingly positive reputation with consistent 5-star reviews praising professional, friendly service, quality workmanship, and strong customer communication."
+    }
+  },
+  {
+    "slug": "american-professional-chimney-masonry-baltimore",
+    "name": "American Professional Chimney & Masonry",
+    "city": "Baltimore",
+    "state": "MD",
+    "address": "",
+    "lat": 39.2908816,
+    "lng": -76.610759,
+    "phone": "",
+    "website": "https://www.americanprofessionalchimney.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Chimney cleaning, sweeps, masonry, gas fireplaces, and solutions for water, smoke, and odor problems.",
+    "certifications": [],
+    "services": [
+      "chimney cleaning",
+      "inspections",
+      "masonry",
+      "gas fireplaces"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:45:23",
+    "sentiment": null
+  },
+  {
+    "slug": "blackburn-chimney-baltimore",
+    "name": "Blackburn Chimney",
+    "city": "Baltimore",
+    "state": "MD",
+    "address": "",
+    "lat": 39.2908816,
+    "lng": -76.610759,
+    "phone": "1776913194",
+    "website": "https://blackburnchimney.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Chimney and fireplace cleaning, repairs, replacements, and inspections in Maryland and Washington DC.",
+    "certifications": [],
+    "services": [
+      "cleaning",
+      "inspections",
+      "repairs",
+      "replacements"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:45:23",
+    "sentiment": null
+  },
+  {
+    "slug": "chimneytek-baltimore",
+    "name": "ChimneyTEK",
+    "city": "Baltimore",
+    "state": "MD",
+    "address": "",
+    "lat": 39.2908816,
+    "lng": -76.610759,
+    "phone": "4107968450",
+    "website": "https://www.chimneytek.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Chimney cleaning, inspections, sweeping, masonry, and fireplace repairs.",
+    "certifications": [],
+    "services": [
+      "inspections",
+      "sweeping",
+      "masonry repairs",
+      "fireplace repairs"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:45:23",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.98,
+      "keywords": [
+        "reliable",
+        "passionate",
+        "honest",
+        "exceptional service",
+        "trustworthy",
+        "award-winning"
+      ],
+      "highlights": [
+        {
+          "text": "Chimneytek is a reliable and reputable company...the best.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Vince is a man with one amazing story! He is in the business to help people.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Integrity and award winning service is what the ChimneyTek team is all about.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "I know the proprietor, Vince personally and, trust him implicitly.",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "ChimneyTek enjoys overwhelmingly positive sentiment with customers consistently praising Vince's passion, reliability, honesty, and exceptional service quality in chimney maintenance and repairs."
+    }
+  },
+  {
+    "slug": "magic-broom-chimney-baltimore",
+    "name": "Magic Broom Chimney",
+    "city": "Baltimore",
+    "state": "MD",
+    "address": "",
+    "lat": 39.2908816,
+    "lng": -76.610759,
+    "phone": "301-843-1491",
+    "website": "https://magicbroom.net",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "CSIA certified chimney sweeps and services in Southern Maryland.",
+    "certifications": [],
+    "services": [
+      "chimney sweeps",
+      "inspections"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:45:23",
+    "sentiment": null
+  }
+]

@@ -1,0 +1,64 @@
+[
+  {
+    "slug": "black-goose-chimney-newport-news",
+    "name": "Black Goose Chimney",
+    "city": "newport-news",
+    "state": "VA",
+    "address": "",
+    "lat": 36.9775016,
+    "lng": -76.42977,
+    "phone": "1757596229",
+    "website": "https://blackgoose.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Chimney sweeping, repair, installation, and restoration serving Southeast Virginia including Newport News, Williamsburg, Norfolk, Virginia Beach.",
+    "certifications": [],
+    "services": [
+      "chimney sweeping",
+      "chimney inspections",
+      "fireplace repairs",
+      "dryer vent cleaning"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:45:09",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.98,
+      "keywords": [
+        "professional",
+        "knowledgeable",
+        "honest",
+        "thorough",
+        "friendly",
+        "on-time"
+      ],
+      "highlights": [
+        {
+          "text": "Outstanding! John is very honest about his work and in his assessment on chimney products.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Knowledge and honesty-Finally! We want a company who wants to help us and is willing to work to do that!",
+          "sentiment": "positive"
+        },
+        {
+          "text": "They are rare in today's world and I appreciate it. Just outstanding, polite, neat, efficient and knowledgable.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "After dealing with three other companies and insurmountable stresses, they replaced our Chase Cover professionally, quickly and at the quoted price.",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Black Goose Chimney consistently receives exceptional reviews praising their professional expertise, honesty, thorough service, and courteous staff, establishing them as a highly trusted and recommended chimney service provider."
+    }
+  }
+]

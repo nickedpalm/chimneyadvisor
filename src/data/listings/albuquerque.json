@@ -1,0 +1,82 @@
+[
+  {
+    "slug": "amrak-chimney-sweeping-llc-albuquerque",
+    "name": "Amrak Chimney Sweeping LLC",
+    "city": "Albuquerque",
+    "state": "NM",
+    "address": "",
+    "lat": 35.0841034,
+    "lng": -106.650985,
+    "phone": "505-850-8663",
+    "website": "https://www.amrakchimneysweeps.com",
+    "email": "chris.mayo@earthlink.net",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Chimney sweep cleaning and inspections serving Albuquerque, East Mountains, Edgewood, Tijeras, Cedar Crest, Sandia Park, Santa Fe, Los Lunas, and Rio Rancho since 2006.",
+    "certifications": [],
+    "services": [],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:49:09",
+    "sentiment": null
+  },
+  {
+    "slug": "cbs-chimney-sweepers-albuquerque",
+    "name": "CBS Chimney Sweepers",
+    "city": "Albuquerque",
+    "state": "NM",
+    "address": "",
+    "lat": 35.0841034,
+    "lng": -106.650985,
+    "phone": "9631901840",
+    "website": "https://cbschimneysweepers.com",
+    "email": "eben@eyebytes.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Expert chimney inspection services including level 1, 2, and 3 inspections. Fully licensed, bonded, and insured, serving Albuquerque metro area since 1976 with knowledge of local building codes and New Mexico climate.",
+    "certifications": [],
+    "services": [],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:49:09",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.95,
+      "keywords": [
+        "professional",
+        "informative",
+        "protective",
+        "thorough",
+        "well-represented",
+        "quality work"
+      ],
+      "highlights": [
+        {
+          "text": "Mike was professional and informative and represented his company well.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "He protected my carpet and hearth and prepared the fireplace opening so that no soot would escape",
+          "sentiment": "positive"
+        },
+        {
+          "text": "He did a great job!",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "CBS Chimney Sweepers delivers excellent service with professional technicians who are meticulous about protection and quality workmanship."
+    }
+  }
+]

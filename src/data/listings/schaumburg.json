@@ -1,0 +1,59 @@
+[
+  {
+    "slug": "windy-chimney-services-schaumburg",
+    "name": "Windy Chimney Services",
+    "city": "schaumburg",
+    "state": "IL",
+    "address": "",
+    "lat": 42.0333608,
+    "lng": -88.083406,
+    "phone": "9150737677",
+    "website": "https://windychimney.com",
+    "email": "david@brinkbids.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Chimney sweeps, inspections, repairs, tuckpointing, animal removal, and vent sweeps in Schaumburg and Chicagoland.",
+    "certifications": [],
+    "services": [],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:44:15",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.98,
+      "keywords": [
+        "professional",
+        "friendly",
+        "knowledgeable",
+        "timely",
+        "trustworthy",
+        "quality work"
+      ],
+      "highlights": [
+        {
+          "text": "They Windy Chimney staff was absolutely amazing! I feel much safer and better now.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Very professional, arrived on time. Completed the services as explained.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Clean, friendly and didn't try to sell me something I didn't need.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Everything about dealing with them was professional, timely, respectful and pleasant!",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Windy Chimney Services has exceptional customer sentiment with consistent praise for professional service, punctuality, expertise, and honest business practices across all reviews."
+    }
+  }
+]

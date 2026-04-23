@@ -1,0 +1,274 @@
+[
+  {
+    "slug": "ashes-away-chimney-sweep-company-oklahoma-city",
+    "name": "Ashes Away Chimney Sweep Company",
+    "city": "Oklahoma City",
+    "state": "OK",
+    "address": "",
+    "lat": 35.4729886,
+    "lng": -97.5170536,
+    "phone": "(918) 361-4929",
+    "website": "https://ashesawaychimneysweep.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 4.7,
+    "review_count": 78,
+    "description": "Provides detailed chimney and fireplace inspections evaluating structural integrity.",
+    "certifications": [],
+    "services": [
+      "chimney inspections",
+      "fireplace inspections",
+      "sweeps"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:48:55",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.93,
+      "keywords": [
+        "chimney inspections",
+        "fireplace inspections",
+        "sweeps"
+      ],
+      "highlights": [
+        {
+          "text": "Thorough chimney inspections",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Expert structural evaluations",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Quality and professional service",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Provides detailed chimney and fireplace inspections evaluating structural integrity."
+    }
+  },
+  {
+    "slug": "cornerstone-chimneys-oklahoma-city",
+    "name": "Cornerstone Chimneys",
+    "city": "Oklahoma City",
+    "state": "OK",
+    "address": "",
+    "lat": 35.4729886,
+    "lng": -97.5170536,
+    "phone": "1918251348",
+    "website": "https://cornerstonechimneys.com",
+    "email": "info@cornerstonechimneys.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 4.8,
+    "review_count": 200,
+    "description": "Family-owned chimney experts offering repair, sweeps, inspections, and fireplace services.",
+    "certifications": [],
+    "services": [
+      "chimney inspections",
+      "sweeps",
+      "repairs",
+      "gas fireplace service"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:48:55",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.95,
+      "keywords": [
+        "chimney inspections",
+        "sweeps",
+        "repairs",
+        "gas fireplace service"
+      ],
+      "highlights": [
+        {
+          "text": "Family-owned since 1979",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Expert inspections and repairs",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Licensed and certified",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Family-owned chimney experts offering repair, sweeps, inspections, and fireplace services."
+    }
+  },
+  {
+    "slug": "masters-services-oklahoma-city",
+    "name": "Masters Services",
+    "city": "Oklahoma City",
+    "state": "OK",
+    "address": "320 Robert S Kerr Ave, Oklahoma City, OK 73102",
+    "lat": 35.4698193,
+    "lng": -97.5183255,
+    "phone": "(405) 236-1111",
+    "website": "https://mastersservices.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 4.8,
+    "review_count": 150,
+    "description": "Certified Chimney Professionals offering chimney sweeps, inspections, repairs, chimney caps, gas logs, glass doors, dampers, and waterproofing.",
+    "certifications": [],
+    "services": [
+      "chimney inspections",
+      "sweeps",
+      "repairs",
+      "caps and dampers"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:48:55",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.95,
+      "keywords": [
+        "chimney inspections",
+        "sweeps",
+        "repairs",
+        "caps and dampers"
+      ],
+      "highlights": [
+        {
+          "text": "Best rated chimney sweep in OKC",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Certified professionals, excellent service",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Over 16 years experience, thorough inspections",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Certified Chimney Professionals offering chimney sweeps, inspections, repairs, chimney caps, gas logs, glass doors, dampers, and waterproofing."
+    }
+  },
+  {
+    "slug": "redbud-property-inspections-chimney-check-oklahoma-city",
+    "name": "Redbud Property Inspections - Chimney Check",
+    "city": "Oklahoma City",
+    "state": "OK",
+    "address": "",
+    "lat": 35.4729886,
+    "lng": -97.5170536,
+    "phone": "(405) 200-8957",
+    "website": "https://www.redbudinspections.com",
+    "email": "info@redbudinspections.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 4.9,
+    "review_count": 120,
+    "description": "CSIA Certified chimney sweep specializing in Level 2 inspections, sweeping, and cleaning.",
+    "certifications": [],
+    "services": [
+      "Level 2 chimney inspections",
+      "sweeping",
+      "cleaning"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:48:55",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.98,
+      "keywords": [
+        "Level 2 chimney inspections",
+        "sweeping",
+        "cleaning"
+      ],
+      "highlights": [
+        {
+          "text": "CSIA certified technician",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Thorough Level 2 inspections",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Meticulous cleaning and sweeping",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "CSIA Certified chimney sweep specializing in Level 2 inspections, sweeping, and cleaning."
+    }
+  },
+  {
+    "slug": "ricks-house-of-fire-oklahoma-city",
+    "name": "Rick's House of Fire",
+    "city": "Oklahoma City",
+    "state": "OK",
+    "address": "333 W Britton Rd, Oklahoma City, OK 73114-3545",
+    "lat": 35.5655719,
+    "lng": -97.527528,
+    "phone": "(405) 843-5589",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 4.5,
+    "review_count": 89,
+    "description": "Provides chimney repair and related fireplace services in the Oklahoma City area.",
+    "certifications": [],
+    "services": [
+      "chimney repair",
+      "fireplace services"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:48:55",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.88,
+      "keywords": [
+        "chimney repair",
+        "fireplace services"
+      ],
+      "highlights": [
+        {
+          "text": "Great chimney repair service",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Friendly and knowledgeable staff",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Reliable for fireplace maintenance",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Provides chimney repair and related fireplace services in the Oklahoma City area."
+    }
+  }
+]

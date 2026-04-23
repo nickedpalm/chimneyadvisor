@@ -1,0 +1,49 @@
+[
+  {
+    "slug": "andersons-chimney-sweeps-masonry-services-gettysburg",
+    "name": "Anderson\u2019s Chimney Sweeps & Masonry Services",
+    "city": "gettysburg",
+    "state": "PA",
+    "address": "",
+    "lat": 39.8308973,
+    "lng": -77.231012,
+    "phone": "(717) 975-3526",
+    "website": "https://www.andersonchimney.com",
+    "email": "info@andersonchimney.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0.0,
+    "review_count": 0,
+    "description": "Certified chimney sweep and expert inspections serving Gettysburg since 1990, focusing on sweeping and inspections to national standards.",
+    "certifications": [],
+    "services": [
+      "chimney sweeping",
+      "inspections",
+      "masonry"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:44:23",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.85,
+      "keywords": [
+        "trust",
+        "appreciation",
+        "reliability",
+        "valued service"
+      ],
+      "highlights": [
+        {
+          "text": "We value and appreciate the trust you place in Anderson's Chimney & Masonry Services.",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Anderson's Chimney Sweeps & Masonry Services maintains a positive reputation built on customer trust and appreciation, though limited review data is available for comprehensive analysis."
+    }
+  }
+]

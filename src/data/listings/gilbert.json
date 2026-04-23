@@ -1,0 +1,31 @@
+[
+  {
+    "slug": "multum-solutions-llc-gilbert",
+    "name": "Multum Solutions LLC",
+    "city": "gilbert",
+    "state": "AZ",
+    "address": "68 W. Del Rio St., Gilbert, AZ 85233",
+    "lat": 33.315348,
+    "lng": -111.7913556,
+    "phone": "(480) 849-7280",
+    "website": "Not provided",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "CSIA-Certified chimney inspection service in Gilbert area.",
+    "certifications": [],
+    "services": [
+      "chimney inspection"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:46:21",
+    "sentiment": null
+  }
+]

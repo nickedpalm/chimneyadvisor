@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "chimney-inspection-enterprise-nv-enterprise",
+    "name": "Chimney Inspection Enterprise, NV",
+    "city": "enterprise",
+    "state": "NV",
+    "address": "Not provided",
+    "lat": 36.0127849,
+    "lng": -115.2173341,
+    "phone": "(725) 525-3024",
+    "website": "https://www.chimneyfireplaceenterprise.com/chimney-inspection-enterprise-nv/",
+    "email": "info@chimneyfireplaceenterprise.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Fully licensed and insured chimney and fireplace repair and installation company offering 24/7 fireplace and chimney services",
+    "certifications": [],
+    "services": [
+      "chimney inspection",
+      "fireplace repair",
+      "chimney repair",
+      "installation"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:48:35",
+    "sentiment": null
+  }
+]

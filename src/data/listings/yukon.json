@@ -1,0 +1,56 @@
+[
+  {
+    "slug": "tims-home-maintenance-llc-yukon",
+    "name": "Tim's Home Maintenance LLC",
+    "city": "yukon",
+    "state": "OK",
+    "address": "108 Maindale Dr, Yukon, OK 73099",
+    "lat": 35.5067259,
+    "lng": -97.7625386,
+    "phone": "(502) 615-9454",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 4.4,
+    "review_count": 18,
+    "description": "Home maintenance company providing chimney services.",
+    "certifications": [],
+    "services": [
+      "chimney inspections",
+      "maintenance",
+      "repairs"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:48:55",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.85,
+      "keywords": [
+        "chimney inspections",
+        "maintenance",
+        "repairs"
+      ],
+      "highlights": [
+        {
+          "text": "Dependable home maintenance",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Good chimney work",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Affordable and thorough",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Home maintenance company providing chimney services."
+    }
+  }
+]

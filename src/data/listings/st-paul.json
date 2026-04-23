@@ -1,0 +1,33 @@
+[
+  {
+    "slug": "able-chimney-sweeps-st-paul",
+    "name": "Able Chimney Sweeps",
+    "city": "st-paul",
+    "state": "MN",
+    "address": "",
+    "lat": 44.9497487,
+    "lng": -93.0931028,
+    "phone": "",
+    "website": "https://www.ablechimneysweeps.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "CSIA certified professionals offering chimney cleaning, inspection, and repairs in Minneapolis and St. Paul.",
+    "certifications": [],
+    "services": [
+      "chimney cleaning",
+      "chimney inspection",
+      "chimney repairs"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-23 02:47:12",
+    "sentiment": null
+  }
+]
